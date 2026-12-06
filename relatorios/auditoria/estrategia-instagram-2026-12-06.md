@@ -20,7 +20,7 @@ Duas coisas que não fecham e precisam ser checadas no app (NÃO SEI a explicaç
 2. A queda de ~97% entre 30/11 e 01/12 e ficar em ~10 por 5 dias. Pode ser mudança do conteúdo, atraso de dados ou outra coisa; restrição formal não há (ver hipótese 3).
 
 ## 2. Diagnóstico (hipóteses, da mais provável à menos)
-1. **Audiência errada ou inativa (ESTIMATIVA, alta).** Segue 2.679 e tem 2.120: padrão de "seguir para ser seguido". Esse público tende a não interagir com tributário, e o Instagram mostra o post primeiro a quem costuma interagir. Alcance de 0,3% dos seguidores é coerente com isso.
+1. **Audiência errada ou inativa (confirmada em parte: 42,8% fora do Brasil, ver 2.2).** Segue 2.679 e tem 2.120: padrão de "seguir para ser seguido". Esse público tende a não interagir com tributário, e o Instagram mostra o post primeiro a quem costuma interagir. Alcance de 0,3% dos seguidores é coerente com isso.
 2. **Conteúdo sem motivo para salvar ou compartilhar (ESTIMATIVA, alta).** 0 salvamentos e 1 compartilhamento em 16 posts. Slides com 55 a 65 palavras, rótulos no lugar de fatos, arte com cara de IA (ver auditoria).
 3. **Restrição de distribuição da conta: improvável (FATO do print do Diego, 06/12 20:53).** Status da Conta: "Sua conta atende a todas as nossas diretrizes", sem conteúdo removido, sem restrição de recurso, sem limite de recomendação; Recursos, Remoções, Qualificação de recomendação, Menores de 18 e Monetização todos com visto verde. NÃO SEI se o algoritmo reduz o alcance sem aparecer nesse painel.
 4. **Perda do que funcionava em outubro (ESTIMATIVA, média).** Em out. havia reels e stories diários; o alcance diário daquele período foi baixo (3 a 165), então não prova que reel era melhor. NÃO SEI.
@@ -35,6 +35,18 @@ Duas coisas que não fecham e precisam ser checadas no app (NÃO SEI a explicaç
 - Proposta de bio para o Diego aprovar (não aplicada; ≤150 caracteres; texto de marketing sujeito a revisão de quem cuida de regras de publicidade da profissão, NÃO SEI se há restrição):
   "Decisões da Receita explicadas, com a fonte.\nRecuperação e redução de tributos para empresas.\n👇 Fale no WhatsApp"
 - Ajustes simples: trocar categoria para a mais específica que o Instagram oferecer para consultoria tributária/financeira (NÃO SEI o nome exato na versão do app do Diego); recentralizar o logo do avatar com folga de ~15% do círculo; nomear e ordenar os destaques ("Decisões", "Como funciona", "Casos", "Fale agora").
+
+### 2.2 Audiência (prints do Diego, 06/12 20:58, FATO)
+- País: Brasil 57,2%, Índia 11,8%, Estados Unidos 7,8%, Vietnã 2,7%, Indonésia 2,3%. **Ou seja, 42,8% dos seguidores estão fora do Brasil.**
+- Idioma: português 50,1%, inglês 36,3%, híndi 4,6%, indonésio 1,9%, espanhol 1,9%.
+- Gênero: homens 73,3%, mulheres 26,7%.
+- Idade: 13-17 0,7% · 18-24 5,9% · 25-34 23,4% · 35-44 29,7% · 45-54 22,7% · 55-64 12,7% · 65+ 4,8%. Entre 25 e 54 anos: 75,8%.
+- Conta feita (ESTIMATIVA): 57,2% de 2.120 dá cerca de 1.210 seguidores no Brasil, e 50,1% falam português, cerca de 1.060. O público que a Reduza pode de fato atender é essa ordem de grandeza, não 2.120.
+- Leitura (ESTIMATIVA, alta): Índia, EUA, Vietnã e Indonésia não são mercado de recuperação de tributo brasileiro. É provável que sejam contas de baixa qualidade vindas de seguir em massa, mas NÃO SEI a origem. Se o Instagram testa cada post em uma amostra de seguidores e quase metade não interage, o post perde distribuição antes de chegar ao público certo. Isso explica bem alcance de 5 a 12 e zero salvamento, mas não está provado.
+- Parte boa (FATO): a faixa de idade de quem é brasileiro e adulto (35 a 54 anos = 52,4%) é a de quem decide em empresa. O problema é a proporção, não o perfil dos que são do público certo.
+- Faltam: cidades do Brasil, horários de atividade e o gráfico de variação de seguidores (aparece cortado nos prints).
+
+**Consequência na estratégia**: a Frente C passa a ter como primeiro passo **parar de seguir em massa** e **parar de aceitar ou retribuir seguidores fora do Brasil**; a limpeza dos seguidores estrangeiros fica como decisão do Diego (o app só remove um por um; NÃO SEI de ferramenta em massa segura e não recomendo apps de terceiros que pedem a senha). Meta de audiência nova: seguidores brasileiros, empresários e contadores de 25 a 54 anos, medida por esse mesmo painel (hoje 57,2% Brasil).
 
 ## 3. Estratégia: 4 frentes em 4 semanas
 ### Frente A. Diagnosticar antes de produzir mais (semana 1)
