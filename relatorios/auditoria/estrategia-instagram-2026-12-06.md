@@ -24,7 +24,17 @@ Duas coisas que não fecham e precisam ser checadas no app (NÃO SEI a explicaç
 2. **Conteúdo sem motivo para salvar ou compartilhar (ESTIMATIVA, alta).** 0 salvamentos e 1 compartilhamento em 16 posts. Slides com 55 a 65 palavras, rótulos no lugar de fatos, arte com cara de IA (ver auditoria).
 3. **Restrição de distribuição da conta: improvável (FATO do print do Diego, 06/12 20:53).** Status da Conta: "Sua conta atende a todas as nossas diretrizes", sem conteúdo removido, sem restrição de recurso, sem limite de recomendação; Recursos, Remoções, Qualificação de recomendação, Menores de 18 e Monetização todos com visto verde. NÃO SEI se o algoritmo reduz o alcance sem aparecer nesse painel.
 4. **Perda do que funcionava em outubro (ESTIMATIVA, média).** Em out. havia reels e stories diários; o alcance diário daquele período foi baixo (3 a 165), então não prova que reel era melhor. NÃO SEI.
-5. **Perfil sem promessa clara (NÃO SEI).** Não vi bio, destaques nem link. Preciso de print.
+5. **Perfil sem promessa clara (ESTIMATIVA, média; ver 2.1).** A bio descreve serviços, não diz para quem nem por que seguir, e não mostra a prova (decisões com fonte oficial) que o conteúdo entrega.
+
+### 2.1 Perfil (print do Diego, 06/12 20:54, FATO)
+- Nome: "Reduza Tributos | Especialista em Tributação". Categoria: "Produto/serviço". 1.006 posts, 2.120 seguidores, 2.678 seguindo (confere com o Metricool).
+- Bio: "Especialistas em redução tributária / Planejamento · Auditoria · Revisão / Recuperação e Parcelamento de Tributos / 👇 Fale agora". Link: reduzatributos.com.br/lin… e mais 1 link. Threads ligado.
+- Avatar: logo sobre círculo preto; "REDUZA" encosta nas bordas do círculo e o lema some. Há uma nota "Opinião impopular…" e anel de story ativo. Destaques: círculos dourados, títulos ilegíveis no print (parcialmente cobertos pela barra do app).
+- Leitura (ESTIMATIVA): a bio é uma lista de serviços iguais aos de qualquer escritório; falta público ("empresas"), prova e motivo para seguir. "Produto/serviço" é uma categoria genérica. O nome já tem a palavra-chave de busca ("Tributação"), o que é bom.
+- NÃO SEI: por que há 1.006 posts (conta antiga, posts apagados do Metricool ou outra origem); o que há na grade, nos destaques e no segundo link. Preciso de mais prints (grade e destaques).
+- Proposta de bio para o Diego aprovar (não aplicada; ≤150 caracteres; texto de marketing sujeito a revisão de quem cuida de regras de publicidade da profissão, NÃO SEI se há restrição):
+  "Decisões da Receita explicadas, com a fonte.\nRecuperação e redução de tributos para empresas.\n👇 Fale no WhatsApp"
+- Ajustes simples: trocar categoria para a mais específica que o Instagram oferecer para consultoria tributária/financeira (NÃO SEI o nome exato na versão do app do Diego); recentralizar o logo do avatar com folga de ~15% do círculo; nomear e ordenar os destaques ("Decisões", "Como funciona", "Casos", "Fale agora").
 
 ## 3. Estratégia: 4 frentes em 4 semanas
 ### Frente A. Diagnosticar antes de produzir mais (semana 1)
