@@ -17,18 +17,18 @@ Nada aqui foi publicado ou alterado. Metas são relativas ao ponto de partida de
 
 Duas coisas que não fecham e precisam ser checadas no app (NÃO SEI a explicação):
 1. O alcance diário da conta em novembro (centenas) é muito maior do que o alcance dos carrosséis do mesmo dia (5 a 12). Ou o Metricool mede de forma diferente, ou o alcance vinha de outro lugar (stories, reels, impulsionamento, perfil).
-2. A queda de ~97% entre 30/11 e 01/12 e ficar em ~10 por 5 dias. Pode ser restrição de distribuição, mudança do conteúdo, atraso de dados ou outra coisa.
+2. A queda de ~97% entre 30/11 e 01/12 e ficar em ~10 por 5 dias. Pode ser mudança do conteúdo, atraso de dados ou outra coisa; restrição formal não há (ver hipótese 3).
 
 ## 2. Diagnóstico (hipóteses, da mais provável à menos)
 1. **Audiência errada ou inativa (ESTIMATIVA, alta).** Segue 2.679 e tem 2.120: padrão de "seguir para ser seguido". Esse público tende a não interagir com tributário, e o Instagram mostra o post primeiro a quem costuma interagir. Alcance de 0,3% dos seguidores é coerente com isso.
 2. **Conteúdo sem motivo para salvar ou compartilhar (ESTIMATIVA, alta).** 0 salvamentos e 1 compartilhamento em 16 posts. Slides com 55 a 65 palavras, rótulos no lugar de fatos, arte com cara de IA (ver auditoria).
-3. **Possível restrição de distribuição da conta (NÃO SEI).** A queda abrupta pede checagem em Instagram > Painel profissional > Status da conta, e em "Elegibilidade para recomendação".
+3. **Restrição de distribuição da conta: improvável (FATO do print do Diego, 06/12 20:53).** Status da Conta: "Sua conta atende a todas as nossas diretrizes", sem conteúdo removido, sem restrição de recurso, sem limite de recomendação; Recursos, Remoções, Qualificação de recomendação, Menores de 18 e Monetização todos com visto verde. NÃO SEI se o algoritmo reduz o alcance sem aparecer nesse painel.
 4. **Perda do que funcionava em outubro (ESTIMATIVA, média).** Em out. havia reels e stories diários; o alcance diário daquele período foi baixo (3 a 165), então não prova que reel era melhor. NÃO SEI.
 5. **Perfil sem promessa clara (NÃO SEI).** Não vi bio, destaques nem link. Preciso de print.
 
 ## 3. Estratégia: 4 frentes em 4 semanas
 ### Frente A. Diagnosticar antes de produzir mais (semana 1)
-- Diego confere no app: Status da conta, elegibilidade, bio, link, destaques, e manda prints (alcance por formato, seguidores por origem, **quem são os seguidores**: cidade, idade, "seguidores mais ativos").
+- Status da conta já conferido (tudo verde). Faltam os prints de: bio, link, destaques (alcance por formato, seguidores por origem, **quem são os seguidores**: cidade, idade, "seguidores mais ativos").
 - Abrir os posts de 13/11 (pico de alcance) e comparar com os de dezembro.
 - Pausar o "1 carrossel por dia" até haver peça melhor. **Menos posts, melhores.** Meta de 3 carrosséis por semana.
 
@@ -58,7 +58,7 @@ Painel semanal (Metricool): alcance mediano por post, salvamentos, compartilhame
 
 | Semana | Foco | Sinal de que funcionou (hipótese) |
 |---|---|---|
-| 1 | Diagnóstico + pausa do volume + bio | Causa do corte de 01/12 identificada ou descartada |
+| 1 | Diagnóstico (Insights, seguidores) + pausa do volume + bio | Causa do corte de 01/12 identificada ou descartada |
 | 2 | Primeira peça no modelo novo + stories | Mediana de alcance acima de 7 e ≥ 1 salvamento |
 | 3 | Peça "guarde isto" + divulgação pelos sócios | Salvamentos e compartilhamentos > 0 de forma recorrente |
 | 4 | Vídeo com rosto contra carrossel | Comparar alcance e seguidores ganhos por peça |
