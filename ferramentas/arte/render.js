@@ -4,6 +4,7 @@
 // O QA automático NÃO substitui a conferência visual (Read em cada PNG): ver LEIAME.md.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
+const { personagem, PERSONAGENS } = require('./personagens');
 const logo = fs.readFileSync(path.join(__dirname, 'assets/logo-reduza-header.png')).toString('base64');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b class=al>$1</b>').replace(/==(.+?)==/g, '<span class=ou>$1</span>');
@@ -34,21 +35,29 @@ table{width:100%;border-collapse:collapse;margin-top:10px}
 th{font-size:28px;letter-spacing:.1em;text-transform:uppercase;color:var(--ouroclaro);text-align:left;padding:0 18px 16px 0;border-bottom:3px solid var(--ouro);font-weight:600}
 td{font-size:42px;line-height:1.25;padding:36px 18px 36px 0;border-bottom:1.5px solid rgba(201,162,39,.4);vertical-align:top;color:#E9E4D8}
 td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}td.src2{font-size:30px;color:var(--aux)}
+.row{position:absolute;left:90px;right:90px;bottom:206px;display:flex;align-items:flex-end;gap:26px}
+.badge{width:280px;height:340px;flex:none;border-radius:50%/45%;background:radial-gradient(circle at 50% 38%,#4a3b14,#14110a);overflow:hidden;display:flex;align-items:flex-end;border:3px solid #C9A227}
+.fala{flex:1;border:2px solid var(--ouro);background:rgba(201,162,39,.10);border-radius:24px 24px 24px 4px;padding:24px 28px;margin-bottom:40px}
+.fala small{display:block;font-size:28px;font-weight:600;letter-spacing:.06em;color:var(--ouroclaro);margin-bottom:10px;text-transform:uppercase}.fala div{font-size:40px;line-height:1.28;color:#F5F2EA}
+.av{width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid var(--ouro);background:#2a220c;display:inline-flex;align-items:flex-end;vertical-align:middle;margin-left:18px}
 .pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
 .wa{display:flex;align-items:center;gap:30px;border:2px solid var(--ouro);background:rgba(201,162,39,.10);padding:34px 40px;border-radius:20px}
 .wa svg{width:84px;height:84px;flex:none}.wa div{font-size:30px;color:var(--aux)}.wa strong{display:block;font-size:58px;color:var(--ouroclaro)}`;
 const WA = `<svg viewBox="0 0 64 64"><path d="M32 6C17.6 6 6 17.4 6 31.5c0 4.7 1.3 9.1 3.6 12.9L6 58l14-3.5c3.6 1.9 7.6 3 11.9 3C46.400 57.500 58 46.100 58 32S46.400 6 32 6z" fill="none" stroke="#C9A227" stroke-width="4"/><path d="M24 20c1 0 2 0 2.6 1.4l1.8 4c.3.8.1 1.5-.5 2.2l-1.2 1.3c1.8 3.4 4.4 5.9 7.9 7.7l1.5-1.6c.6-.6 1.3-.8 2.1-.4l4 1.9c1 .5 1.2 1.3.9 2.4-.5 2.4-2.8 4.2-5.5 4C27 40.8 19.2 31.7 19.5 25.4 19.6 22.3 21.700 20 24 20z" fill="#E8C766"/></svg>`;
 const frame = body => `<div class=bg></div><div class=frame></div>${body}`;
 const chip = e => `<span class="chip ${/^urgente/i.test(e) ? 'cheio' : ''}">${esc(e)}</span>`;
-const head = s => `<div class=head>${chip(s.etiqueta)}<i>${esc(s.pagina || '@reduzatributos')}</i></div>`;
+const av = s => s.personagem ? `<span class=av>${personagem(s.personagem)}</span>` : '';
+const head = s => `<div class=head>${chip(s.etiqueta)}<i>${esc(s.pagina || '@reduzatributos')}${av(s)}</i></div>`;
+const fala = (s, texto) => { const p = PERSONAGENS[s.personagem]; return `<div class=row><div class=badge>${personagem(s.personagem)}</div><div class=fala><small>${p.nome} · ${p.papel} · personagem ilustrado</small><div>${rich(texto)}</div></div></div>`; };
 const foot = (txt = 'Entenda na legenda →') => `<div class=foot><img src="data:image/png;base64,${logo}"><span>${esc(txt)}</span></div>`;
 const tabela = t => `<table><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${t.linhas.map(l => `<tr>${l.map((c, i) => `<td class="${i === l.length - 1 && t.fonteNaUltima ? 'src2' : ''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
 // Formato de referência: @grupoplanning (formato, nunca texto/arte): título enorme em caixa alta, 1 palavra de destaque, dado gigante, tabela, "Entenda na legenda".
 const T = {
-  capa: s => frame(`${head(s)}<div class=main style="justify-content:center">
+  capa: s => frame(`${head({ ...s, personagem: null })}<div class=main style="justify-content:${s.personagem ? 'flex-start' : 'center'};${s.personagem ? 'padding-top:30px' : ''}">
     ${s.dado ? `<div class=dado>${esc(s.dado)}</div>` : ''}
     <h1 class=serif id=fit style="font-size:120px;line-height:1.06;text-transform:uppercase;letter-spacing:-.005em">${rich(s.titulo)}</h1></div>
-    ${s.fonte ? `<div class=src style="position:absolute;left:90px;right:90px;bottom:204px">${esc(s.fonte)}</div>` : ''}${foot()}`),
+    ${s.personagem ? fala(s, s.fala) : ''}
+    ${s.fonte && !s.personagem ? `<div class=src style="position:absolute;left:90px;right:90px;bottom:204px">${esc(s.fonte)}</div>` : ''}${foot()}`),
   miolo: s => frame(`${head(s)}<div class=main>
     <h2 class=serif style="font-size:64px;line-height:1.14;margin:30px 0 34px">${rich(s.titulo)}</h2>
     ${s.dado ? `<div class=dado>${esc(s.dado)}</div><div class=dado-r>${rich(s.corpo || '')}</div>` : (s.corpo ? `<div class=p style="margin-bottom:34px">${rich(s.corpo)}</div>` : '')}
@@ -62,7 +71,7 @@ const T = {
     <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>${s.fonte ? `<div class=src>${esc(s.fonte)}</div>` : ''}</div>${foot()}`),
   cta: s => frame(`${head({ etiqueta: s.etiqueta || 'Próximo passo', pagina: s.pagina })}<div class=main>
     <h2 class=serif style="font-size:76px;line-height:1.12;margin:30px 0 34px">${rich(s.titulo)}</h2>
-    <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>
+    <div class=p>${rich(s.corpo)}</div>${s.personagem ? `<div style="flex:1"></div><div style="display:flex;align-items:flex-end;gap:26px;margin-bottom:30px"><div class=badge style="width:230px;height:280px">${personagem(s.personagem)}</div><div class=fala style="margin-bottom:20px"><small>${PERSONAGENS[s.personagem].nome} · ${PERSONAGENS[s.personagem].papel} · personagem ilustrado</small><div>${rich(s.fala)}</div></div></div>` : '<div style="flex:1"></div>'}
     <div class=wa>${WA}<div>${esc(s.chamada || 'Fale com a equipe técnica')}<strong>${esc(s.contato || '(31) 99712-9789')}</strong></div></div>
     <div class=src style="margin-top:26px">${esc(s.rodape || 'Conteúdo informativo; cada caso exige análise individual.')}</div></div>${foot('@reduzatributos')}`),
 };
@@ -93,6 +102,12 @@ const QA = () => {
     if (rects[i].blk === rects[j].blk) continue; const a = rects[i].b, c = rects[j].b, ix = Math.min(a.right, c.right) - Math.max(a.left, c.left), iy = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top);
     if (ix > 6 && iy > 10) out.erros.push(`textos sobrepostos: "${rects[i].t.slice(0, 20)}" e "${rects[j].t.slice(0, 20)}"`);
   }
+  const bl = Array.from(document.querySelectorAll('h1,h2,.row,.warn,.res,.wa,table,.p,.dado,.dado-r,.card,.src,.foot,.head')).map(e => ({ e, r: e.getBoundingClientRect() }));
+  for (let i = 0; i < bl.length; i++) for (let j = i + 1; j < bl.length; j++) {
+    if (bl[i].e.contains(bl[j].e) || bl[j].e.contains(bl[i].e)) continue;
+    const a = bl[i].r, c = bl[j].r, ix = Math.min(a.right, c.right) - Math.max(a.left, c.left), iy = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top);
+    if (ix > 4 && iy > 4) out.erros.push(`blocos sobrepostos: <${bl[i].e.tagName.toLowerCase()}.${bl[i].e.className}> e <${bl[j].e.tagName.toLowerCase()}.${bl[j].e.className}>`);
+  }
   if (out.palavras > 40) out.erros.push(`${out.palavras} palavras (máx. 40 por slide)`);
   return out;
 };
@@ -103,7 +118,7 @@ const QA = () => {
   let i = 1, ruim = 0; const rel = [];
   for (const s of spec.slides) {
     if (!T[s.tipo]) throw new Error('tipo desconhecido: ' + s.tipo);
-    await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready); await p.evaluate(() => { const d = document.querySelector('.dado'); if (d) { let g = 230; while (d.scrollWidth > 900 && g > 90) { g -= 6; d.style.fontSize = g + 'px'; } } const h = document.getElementById('fit'); if (h) { let f = 124; h.style.fontSize = f + 'px'; while (h.getBoundingClientRect().height > (document.querySelector('.dado') ? 520 : 780) && f > 60) { f -= 4; h.style.fontSize = f + 'px'; } } });
+    await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready); await p.evaluate(() => { const d = document.querySelector('.dado'); if (d) { let g = 230; while (d.scrollWidth > 900 && g > 90) { g -= 6; d.style.fontSize = g + 'px'; } } const h = document.getElementById('fit'); if (h) { let f = 124; h.style.fontSize = f + 'px'; const row = document.querySelector('.row'); const lim = () => row ? row.getBoundingClientRect().top - 28 : null; while (((lim() !== null ? h.getBoundingClientRect().bottom > lim() : h.getBoundingClientRect().height > (document.querySelector('.dado') ? 520 : 780))) && f > 56) { f -= 4; h.style.fontSize = f + 'px'; } } });
     const q = await p.evaluate(QA); const f = path.join(out, `slide-${String(i++).padStart(2, '0')}.png`);
     await p.screenshot({ path: f }); rel.push({ arquivo: f, ...q }); if (q.erros.length) ruim++;
     console.log(f, q.erros.length ? 'REPROVADO ' + JSON.stringify(q.erros) : 'QA ok', q.avisos.length ? 'avisos ' + JSON.stringify(q.avisos) : '', q.palavras + ' palavras');

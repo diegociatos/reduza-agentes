@@ -3,7 +3,7 @@
   "arquivo": "exemplo/saida/slide-01.png",
   "erros": [],
   "avisos": [],
-  "palavras": 10
+  "palavras": 30
  },
  {
   "arquivo": "exemplo/saida/slide-02.png",
@@ -21,6 +21,6 @@
   "arquivo": "exemplo/saida/slide-04.png",
   "erros": [],
   "avisos": [],
-  "palavras": 22
+  "palavras": 39
  }
 ]
