@@ -28,3 +28,15 @@ Uso no gabarito: campo `"personagem": "lia"` no JSON do slide (avatar pequeno no
 - Dois retratos da mesma pessoa (mesa com painel Reduza; braços cruzados em fundo escuro), guardados em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/equipe/retrato-mesa.png` e `retrato-bracos.png`.
 - Capa com retrato em P&B e moldura dourada (como a referência, 1 em cada 3 capas): `{"tipo":"capa","foto":"retrato-bracos","pb":true,"alturaFoto":560,"pos":"50% 8%"}`. Slide de apresentação: `{"tipo":"pessoa","foto":"retrato-mesa","legenda":"..."}`.
 - **Nome e função desta pessoa não foram informados; a legenda usa só "Equipe Reduza Tributos". Não escrever nome, cargo, OAB ou título sem o Diego informar.**
+
+## Banco de fotos da "pessoa 2" (6 fotos enviadas em 07/12/2026; declaradas pelo Diego como pessoa real e autorizada)
+Guardadas em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/equipe/pessoa2-*.png`. Uso por tema (sugestão do diretor de arte):
+| Arquivo | Cena | Usar em |
+|---|---|---|
+| `pessoa2-apresentando` | apresenta um gráfico para duas pessoas | slide "Quem responde por você", explicação de números |
+| `pessoa2-quadro` | explica no quadro branco | passo a passo, "como funciona" |
+| `pessoa2-reuniao` | atende à mesa, com caderno | CTA, "fale com a equipe" |
+| `pessoa2-auditorio` | retrato em pé, auditório | capa com retrato P&B (1 em 3 capas) |
+| `pessoa2-atelie` | retrato em um ateliê de alfaiataria | bastidor, post de "feito sob medida" (cena não é a de um escritório: não usar para sugerir sede) |
+| `pessoa2-microfone` | close gravando com microfone | vídeo/podcast, Reel |
+**Nome e função NÃO informados.** A legenda é só "Equipe Reduza Tributos". Não escrever nome, cargo, OAB ou título; não usar a foto "ateliê" ou "microfone" para dizer que é local ou programa que não existam. Prévias com rosto ficam fora do repositório público.

@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "etiqueta": "Prazo",
+   "titulo": "Dívida fiscal travou a ==certidão== da sua empresa?",
+   "foto": "pessoa2-auditorio",
+   "pb": true,
+   "alturaFoto": 600,
+   "pos": "50% 8%",
+   "legenda": "Equipe Reduza Tributos"
+  },
+  {
+   "tipo": "pessoa",
+   "etiqueta": "Quem responde por você",
+   "pagina": "05/06",
+   "titulo": "Explicamos o caminho antes de você decidir.",
+   "foto": "pessoa2-apresentando",
+   "pos": "50% 14%",
+   "legenda": "Equipe Reduza Tributos",
+   "corpo": "Conta no papel, fonte oficial.",
+   "fonte": "Conteúdo informativo; cada caso exige análise individual."
+  }
+ ]
+}
