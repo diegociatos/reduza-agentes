@@ -8,3 +8,6 @@
 6. Acesso ao Search Console ou aprovação de ferramenta paga de palavras-chave.
 7. Decidir se a página do site e as redes seguem preto e dourado (recomendação do diretor: sim, com teste de fundo creme em 1 de 3 carrosséis).
 8. Documento que comprove os R$ 50 milhões, se quiser usar o número além da frase fixa.
+
+## ATENÇÃO (07/12/2026, 12h46): outro processo está publicando na marca Reduza
+O Metricool 7463430 mostra um carrossel de 10 slides (STJ, Tema 1.415) às 12:00 no Instagram, Facebook e LinkedIn e um story às 12:05 (ids 457574041 e 457574066, criados às 08:27, `isAiGenerated true`). **Não foram criados por esta equipe.** Provável outro agente ou rotina com acesso à mesma marca. Resultado: dois carrosséis no mesmo horário. Decisão do Diego: quem é o dono da Reduza (um só), e desligar o outro, para não duplicar nem misturar estilos.

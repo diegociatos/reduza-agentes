@@ -23,3 +23,11 @@ Visual: fundo preto `#0B0B0C`, texto creme, destaque dourado `#C9A227`/`#E8C766`
 
 ## Limites que o QA automático não pega
 Foto ruim, frase confusa, argumento fraco, número errado. Isso é o passo 2 e 3: olhe e pense.
+
+## Atualização de 07/12/2026 (12h50): padrão visual v2, a partir das artes reais da Planejar
+Referência vista de verdade: `planejar-social/posts/_amostra-pagella/_previa.jpg` e `_lote.jpg` (privado do Diego). O que faz a diferença, e agora está no `render.js`:
+1. **Capa = foto em tela cheia** (`"tipo":"capafoto"`), título gigante em caixa alta, uma palavra em itálico dourado, faixa dourada cheia com a etiqueta.
+2. **Miolo alterna fundo escuro e creme** (`"tema":"claro"` ou `"escuro"` por slide): o ritmo das duas referências. Faixa preta com logo no pé dos slides claros.
+3. **Eyebrow editorial** (texto espaçado com fio curto, sem caixa) e **corpo em serifa** (Book Antiqua).
+4. Slide de **print de fonte oficial** (ver abaixo) e **retrato final com CTA** (capafoto).
+Faltam, a fazer: (a) **print da fonte oficial** (a Planejar faz captura do Planalto/DOU com Chrome; aqui o proxy bloqueia gov.br, então depende de liberar o domínio); (b) arco/elemento gráfico recorrente da marca.
