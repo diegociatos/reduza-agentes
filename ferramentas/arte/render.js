@@ -37,7 +37,7 @@ h1,h2{color:var(--creme)}
 table{width:100%;border-collapse:collapse;margin-top:10px}
 th{font-size:28px;letter-spacing:.1em;text-transform:uppercase;color:var(--ouroclaro);text-align:left;padding:0 18px 16px 0;border-bottom:3px solid var(--ouro);font-weight:600}
 td{font-size:42px;line-height:1.25;padding:36px 18px 36px 0;border-bottom:1.5px solid rgba(201,162,39,.4);vertical-align:top;color:#E9E4D8}
-td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}td.src2{font-size:30px;color:var(--aux)}
+td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}table.t3 td:first-child{width:300px;white-space:nowrap}table.t3 td{padding:46px 18px 46px 0}td.src2{font-size:30px;color:var(--aux)}
 .row{position:absolute;left:90px;right:90px;bottom:206px;display:flex;align-items:flex-end;gap:26px}
 .badge{width:280px;height:340px;flex:none;border-radius:50%/45%;background:radial-gradient(circle at 50% 38%,#4a3b14,#14110a);overflow:hidden;display:flex;align-items:flex-end;border:3px solid #C9A227}
 .fala{flex:1;border:2px solid var(--ouro);background:rgba(201,162,39,.10);border-radius:24px 24px 24px 4px;padding:24px 28px;margin-bottom:40px}
@@ -54,7 +54,7 @@ const av = s => s.personagem ? `<span class=av>${personagem(s.personagem)}</span
 const head = s => `<div class=head>${chip(s.etiqueta)}<i>${esc(s.pagina || '@reduzatributos')}${av(s)}</i></div>`;
 const fala = (s, texto) => { const p = PERSONAGENS[s.personagem]; return `<div class=row><div class=badge>${personagem(s.personagem)}</div><div class=fala><small>${p.nome} · ${p.papel} · personagem ilustrado</small><div>${rich(texto)}</div></div></div>`; };
 const foot = (txt = 'Entenda na legenda →') => `<div class=foot><img src="data:image/png;base64,${logo}"><span>${esc(txt)}</span></div>`;
-const tabela = t => `<table><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${t.linhas.map(l => `<tr>${l.map((c, i) => `<td class="${i === l.length - 1 && t.fonteNaUltima ? 'src2' : ''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+const tabela = t => `<table class="${t.colunas.length > 2 && !/^\d/.test(t.linhas[0][0]) ? 't3' : ''}"><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${t.linhas.map(l => `<tr>${l.map((c, i) => `<td class="${i === l.length - 1 && t.fonteNaUltima ? 'src2' : ''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
 // Formato de referência: @grupoplanning (formato, nunca texto/arte): título enorme em caixa alta, 1 palavra de destaque, dado gigante, tabela, "Entenda na legenda".
 const T = {
   capa: s => frame(`${head({ ...s, personagem: null })}<div class=main style="justify-content:${s.personagem || s.foto ? 'flex-start' : 'center'};${s.personagem || s.foto ? 'padding-top:30px' : ''}">
