@@ -22,3 +22,11 @@ testes abaixo. Fuso America/Sao_Paulo. Gerenciar em claude.ai/code/routines.
 3. A rotina consegue fazer push no `main` de reduza-tributos, tributaobra e tributaagro?
 4. Credencial da Cloudflare para o deploy da TributaObra e do Tributa Agro (hoje: manual).
 5. Custo de cada rotina (não sei; o diretor registra o consumo na primeira semana).
+
+## Atualização de 07/12/2026: diretor diário (criado a pedido do Diego)
+Duas rotinas disparam nesta mesma sessão da Reduza (não são sessões novas), fuso America/Sao_Paulo, todo dia:
+| Rotina | Quando | Id | O que faz |
+|---|---|---|---|
+| Reduza: diretor, manhã | 07h19 | `trig_01Je7s8eTEi2YFVrxuXK7CUY` | fila, produção do que falta, notícia, plano do dia |
+| Reduza: diretor, noite | 18h43 | `trig_013TH11ymcPLWBf7Vg3J78Lq` | contagem do dia e da semana, notícia, relatório, ação de amanhã |
+Protocolo e metas: `nuvem/tarefas/rz-diretor-diario.md`. Relatórios: `relatorios/diretor/diario/`. As demais rotinas planejadas acima **continuam não criadas**. Para pausar: `update_trigger` com `enabled=false`. Custo: NÃO SEI (registrar na primeira semana).
