@@ -57,3 +57,7 @@ Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo
 
 ## Foto da equipe trabalhando (enviada em 07/12/2026)
 `equipe-trabalho.png` (privada, mesma branch, 1536x1024): seis pessoas analisando documentos e notebooks, painel da Reduza ao fundo. Uso: slide "Como analisamos" (`{"tipo":"pessoa","foto":"equipe-trabalho","pos":"50% 30%"}`), meio do carrossel de explicação, CTA. Testada e aprovada no QA (formato horizontal encaixa bem na moldura). Atenção ao texto: a foto sugere "a equipe analisa em conjunto"; só afirmar isso se for verdade na prática da Reduza. Legenda: "Equipe Reduza Tributos".
+
+## Foto do escritório amplo (enviada em 07/12/2026)
+`escritorio-amplo.png` (privada, mesma branch, 16:9): cerca de dez pessoas de camiseta/polo da Reduza trabalhando em mesas coletivas, painel da marca ao fundo. Uso: capa de post institucional ("quem somos"), fundo de slide de bastidor.
+**Cuidado de credibilidade:** a foto sugere um escritório grande e uma equipe de uns dez. Só usar com texto que o Diego confirme (número de pessoas, sede, cidade). Nunca escrever "equipe de 10+" ou "nossa sede" sem confirmação; sem número, a legenda é "Equipe Reduza Tributos".
