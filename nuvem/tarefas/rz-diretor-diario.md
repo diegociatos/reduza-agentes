@@ -19,6 +19,9 @@ Continua com o Diego (só proposta): gastar dinheiro ou créditos pagos, anúnci
 | Blog | Artigo do site | 3 por semana | hoje: último em 01/12 |
 Nada disso é fato de desempenho: são metas para testar. Duas semanas sem melhora = muda o formato (uma variável por vez).
 
+## Ferramentas 100% nuvem (sem depender do computador do Diego)
+Arte e publicação: siga `ferramentas/arte/LEIAME.md` (fontes, render, URL pública pelo GitHub, Metricool). Antes de produzir arte numa sessão nova: `sh ferramentas/arte/instalar-fontes.sh`. Site: `git push` na `main` do `reduza-tributos` faz o deploy (Cloudflare Pages). Wrangler e Supabase CLI não estão instalados e não há token; não tente. Drive público e download do Canva estão bloqueados; não contorne.
+
 ## Rotina diária
 ### Manhã (~07h19, plano e produção)
 1. `getBrandSettings` (confirma 7463430) e `getScheduledPosts` dos próximos 3 dias (fila).

@@ -23,7 +23,7 @@ dias: nunca duplicar peça. isAiGenerated false (true se a imagem for de IA).
 **NUNCA publique na marca 6914536 (Diego) nem em qualquer outra marca do Metricool.** Confira o id em toda chamada.
 
 ## Endereço público das imagens
-O Metricool só agenda mídia com URL pública. Se existir um repositório público de mídia da Reduza, use a pasta
+**Decisão de 07/12/2026 (tudo em nuvem):** o próprio `reduza-agentes` é público; use `midia/AAAA-MM-DD/` e o link `raw.githubusercontent.com` (ver `ferramentas/arte/LEIAME.md`), só com peça já aprovada pela checagem. O Metricool só agenda mídia com URL pública. Se existir um repositório público de mídia da Reduza, use a pasta
 `reduza/`; **não use a pasta `diegociatos/` do grupo-ciatos-midia** (é de outra marca). Se não existir, grave o motivo em
 `bloqueado.md` e peça ao diretor para propor a criação (o Diego decide). Confira com `curl -sI` que cada arquivo
 responde 200 antes de agendar.
