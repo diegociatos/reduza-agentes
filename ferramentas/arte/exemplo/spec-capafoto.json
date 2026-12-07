@@ -1,0 +1,23 @@
+{
+ "slides": [
+  {
+   "tipo": "capafoto",
+   "etiqueta": "Atenção, empresário",
+   "titulo": "Dívida fiscal nem sempre ==barra== a certidão da empresa.",
+   "foto": "retrato-pessoa3",
+   "pos": "50% 8%",
+   "apoio": "A lei prevê 3 situações. Veja quais."
+  },
+  {
+   "tipo": "capafoto",
+   "etiqueta": "Prazo",
+   "titulo": "Consulta sobre ==dividendos== vai até 9/12.",
+   "foto": "equipe-trabalho",
+   "pos": "60% 0%",
+   "pb": true,
+   "apoio": "É minuta, não é regra final.",
+   "dy": -170,
+   "zoom": 1.12
+  }
+ ]
+}

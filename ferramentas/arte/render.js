@@ -42,6 +42,11 @@ td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}table.t3 td:fi
 .badge{width:280px;height:340px;flex:none;border-radius:50%/45%;background:radial-gradient(circle at 50% 38%,#4a3b14,#14110a);overflow:hidden;display:flex;align-items:flex-end;border:3px solid #C9A227}
 .fala{flex:1;border:2px solid var(--ouro);background:rgba(201,162,39,.10);border-radius:24px 24px 24px 4px;padding:24px 28px;margin-bottom:40px}
 .fala small{display:block;font-size:28px;font-weight:600;letter-spacing:.06em;color:var(--ouroclaro);margin-bottom:10px;text-transform:uppercase}.fala div{font-size:40px;line-height:1.28;color:#F5F2EA}
+.full{position:absolute;inset:0;overflow:hidden}.full img{width:100%;height:100%;object-fit:cover}.full.pb img{filter:grayscale(1) contrast(1.1) brightness(.8)}
+.full::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,.05) 30%,rgba(11,11,12,.55) 52%,rgba(11,11,12,.96) 78%,#0B0B0C 100%)}
+.fc{position:absolute;left:70px;right:70px;z-index:2}.fc .tag{display:inline-block;background:linear-gradient(90deg,#E8C766,#C9A227);-webkit-text-fill-color:#14100A;color:#14100A;font-weight:800;font-size:34px;letter-spacing:.12em;text-transform:uppercase;padding:14px 30px;margin-bottom:34px}
+.fc h1{font-size:112px;line-height:1.02;text-transform:uppercase;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.6)}.fc .ou{font-style:italic}
+.fc .sub{font-size:42px;line-height:1.3;color:#F5F2EA;margin-top:30px}
 .fotobox{position:relative;width:100%;height:410px;border:3px solid var(--ouro);border-radius:18px;overflow:hidden;margin-bottom:34px}.fotobox img{width:100%;height:100%;object-fit:cover;object-position:50% 26%;filter:contrast(1.04) saturate(.92)}.fotobox.pb img{filter:grayscale(1) contrast(1.08) brightness(.95)}.legfora{font-size:28px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ouroclaro);margin:-14px 0 28px}.fotobox .leg{position:absolute;left:0;right:0;bottom:0;background:rgba(11,11,12,.9);border-top:2px solid rgba(201,162,39,.6);padding:14px 28px;font-size:28px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ouroclaro)}
 .av{width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid var(--ouro);background:#2a220c;display:inline-flex;align-items:flex-end;vertical-align:middle;margin-left:18px}
 .pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
@@ -57,6 +62,10 @@ const foot = (txt = 'Entenda na legenda →') => `<div class=foot><img src="data
 const tabela = t => `<table class="${t.colunas.length > 2 && !/^\d/.test(t.linhas[0][0]) ? 't3' : ''}"><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${t.linhas.map(l => `<tr>${l.map((c, i) => `<td class="${i === l.length - 1 && t.fonteNaUltima ? 'src2' : ''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
 // Formato de referência: @grupoplanning (formato, nunca texto/arte): título enorme em caixa alta, 1 palavra de destaque, dado gigante, tabela, "Entenda na legenda".
 const T = {
+  capafoto: s => `<div class=full ${s.pb ? 'style="" ' : ''}><div class="full ${s.pb ? 'pb' : ''}" style="position:absolute;inset:0"><img src="${foto(s.foto)}" style="object-position:${s.pos || '50% 10%'};transform:translateY(${s.dy || 0}px) scale(${s.zoom || 1});transform-origin:50% 0"></div></div>
+    <div class=fc style="top:${s.topoTag || 96}px"><span class=tag>${esc(s.etiqueta)}</span></div>
+    <div class=fc style="bottom:250px"><h1 class=serif id=fit data-max="${s.maxTitulo || 560}">${rich(s.titulo)}</h1>${s.apoio ? `<div class=sub>${rich(s.apoio)}</div>` : ''}</div>
+    <div class=foot style="z-index:3;left:70px;right:70px;border-top:2px solid rgba(232,199,102,.7)"><img src="data:image/png;base64,${logo}"><span>Entenda na legenda →</span></div>`,
   capa: s => frame(`${head({ ...s, personagem: null })}<div class=main style="justify-content:${s.personagem || s.foto ? 'flex-start' : 'center'};${s.personagem || s.foto ? 'padding-top:30px' : ''}">
     ${s.dado ? `<div class=dado>${esc(s.dado)}</div>` : ''}
     <h1 class=serif id=fit style="font-size:120px;line-height:1.06;text-transform:uppercase;letter-spacing:-.005em">${rich(s.titulo)}</h1></div>
