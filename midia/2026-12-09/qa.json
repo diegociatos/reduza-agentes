@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-09/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Simples Nacional\""
+  ],
+  "palavras": 14
+ },
+ {
+  "arquivo": "../../midia/2026-12-09/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"A régua\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"A régua é de\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"da receita dos últimos 12 mese\"",
+   "contraste 1.0:1 baixo: \"A partir de 28%, Anexo III. Ab\"",
+   "contraste 3.7:1 baixo: \"Fonte: Lei Complementar 123/20\""
+  ],
+  "palavras": 26
+ },
+ {
+  "arquivo": "../../midia/2026-12-09/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 24
+ },
+ {
+  "arquivo": "../../midia/2026-12-09/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Exemplo\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"A conta com números\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Receita em 12 meses\"",
+   "contraste 3.7:1 baixo: \"Folha em 12 meses\"",
+   "contraste 3.7:1 baixo: \"Exemplo ilustrativo, não é cas\""
+  ],
+  "palavras": 27
+ },
+ {
+  "arquivo": "../../midia/2026-12-09/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 16
+ },
+ {
+  "arquivo": "../../midia/2026-12-09/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer conferir o seu\"",
+   "contraste 1.0:1 baixo: \"?\"",
+   "contraste 1.7:1 baixo: \"Envie os números e veja o cená\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 28
+ }
+]

@@ -1,0 +1,8 @@
+{"slides":[
+ {"tipo":"capafoto","etiqueta":"Simples Nacional","titulo":"Seu Simples pode estar no anexo ==errado==.","foto":"retrato-pessoa5","pos":"50% 6%","apoio":"O Fator R decide."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"A régua","pagina":"02/06","titulo":"A régua é de ==28%==.","dado":"28%","corpo":"da receita dos últimos 12 meses em folha de pagamento.","destaque":"A partir de 28%, Anexo III. Abaixo, Anexo V.","fonte":"Fonte: Lei Complementar 123/2006, art. 18."},
+ {"tipo":"miolo","tema":"escuro","etiqueta":"Em resumo","pagina":"03/06","titulo":"Cada anexo tem a sua ==alíquota==.","tabela":{"colunas":["Anexo","1ª faixa","Quando"],"linhas":[["III","6%","Folha a partir de 28%"],["V","15,5%","Folha abaixo de 28%"]]},"fonte":"Vale para atividades sujeitas ao Fator R. Faixas e regras: LC 123/2006."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Exemplo","pagina":"04/06","titulo":"A conta com números ==hipotéticos==.","cartoes":[{"rotulo":"Receita em 12 meses","valor":"R$ 600 mil"},{"rotulo":"Folha em 12 meses","valor":"R$ 168 mil"}],"resultado":"168 ÷ 600 = 28%. Anexo III.","fonte":"Exemplo ilustrativo, não é caso real."},
+ {"tipo":"pessoa","tema":"escuro","etiqueta":"Quem responde por você","pagina":"05/06","titulo":"Antes de decidir, a equipe ==simula==.","foto":"equipe-trabalho","pos":"50% 30%","legenda":"Equipe Reduza Tributos","corpo":"Folha e retirada mudam o resultado.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"cta","tema":"claro","pagina":"06/06","titulo":"Quer conferir o seu ==Fator R==?","corpo":"Envie os números e veja o cenário **antes de decidir**.","secundario":"Salve este post","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}

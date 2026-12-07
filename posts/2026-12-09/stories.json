@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você sabe qual é o Fator R da sua empresa?","opcaoA":"Sei","opcaoB":"Não sei","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Simples Nacional","titulo":"A régua do Fator R:","dado":"28%","corpo":"de folha sobre a receita dos últimos 12 meses.","fonte":"Fonte: LC 123/2006, art. 18.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Como funciona a simulação.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Dois cenários, uma decisão.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do Fator R.","corpo":"Leve a conta para o seu contador.","chamada":"Fale com a equipe técnica"}
+]}
