@@ -61,3 +61,6 @@ Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo
 ## Foto do escritório amplo (enviada em 07/12/2026)
 `escritorio-amplo.png` (privada, mesma branch, 16:9): cerca de dez pessoas de camiseta/polo da Reduza trabalhando em mesas coletivas, painel da marca ao fundo. Uso: capa de post institucional ("quem somos"), fundo de slide de bastidor.
 **Cuidado de credibilidade:** a foto sugere um escritório grande e uma equipe de uns dez. Só usar com texto que o Diego confirme (número de pessoas, sede, cidade). Nunca escrever "equipe de 10+" ou "nossa sede" sem confirmação; sem número, a legenda é "Equipe Reduza Tributos".
+
+## Nomes informados pelo Diego
+- **Pessoa 3 (`retrato-pessoa3.png`): Maria** (informado em 07/12/2026). Só o primeiro nome; **função e sobrenome NÃO informados**: legenda "Maria · Equipe Reduza Tributos", sem cargo e sem texto que diga o que ela faz (ex.: não usar "quem confere o seu cálculo" ao lado do nome dela).
