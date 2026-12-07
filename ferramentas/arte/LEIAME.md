@@ -3,8 +3,8 @@
 
 
 Nada depende do computador do Diego. Fluxo:
-1. `sh ferramentas/arte/instalar-fontes.sh` (uma vez por sessão nova; instala a URW Bookman).
-2. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = dourado, `**texto**` = alerta (coral) só para risco; tipos com `cartoes`, `resultado`, `destaque` no `miolo`; `secundario` no `cta`).
+1. Anexe e clone `diegociatos/diegociatos-agentes` (privado, só leitura; tem a Book Antiqua em `fontes/`), depois `sh ferramentas/arte/instalar-fontes.sh` (uma vez por sessão nova). **Não copie a fonte para este repositório: ele é público.**
+2. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = destaque dourado itálico (uma só palavra na capa), `**texto**` = negrito dourado; no `miolo`: `dado`, `tabela`, `cartoes`, `resultado`, `destaque`; `secundario` no `cta`).
 3. `NODE_PATH=$(npm root -g) node ferramentas/arte/render.js spec.json midia/AAAA-MM-DD` gera `slide-01.png`... em 1080x1350. **Abra cada PNG (Read) e confira** texto cortado, português e número.
 4. Peça aprovada pela checagem do `nuvem/COMUM.md`: `git add midia/AAAA-MM-DD && git commit && git push`. O repositório `reduza-agentes` é **público**, então o arquivo vira URL pública: `https://raw.githubusercontent.com/diegociatos/reduza-agentes/<branch>/midia/AAAA-MM-DD/slide-01.png`. Confira `curl -sI` = 200 antes de agendar.
 5. Agende no Metricool (marca 7463430) com essas URLs.
@@ -12,7 +12,7 @@ Nada depende do computador do Diego. Fluxo:
 
 ## O que foi testado (FATO)
 - Render com Chromium na nuvem: ok (3 slides em `exemplo/saida/`, conferidos).
-- URW Bookman instalada por `apt` na nuvem: ok. **A Bookman Antiqua em si não está disponível**; o CSS pede ela primeiro e usa a URW Bookman, que é clone da mesma família (as formas são muito próximas, não idênticas).
+- **A fonte da marca é a Book Antiqua** (não Bookman Antiqua: eu tinha entendido errado). Os arquivos oficiais estão no repositório privado do Diego e são instalados na nuvem pelo script; sem eles, cai na P052 (Palatino aberta).
 - URL pública via GitHub: 200 (testado com `exemplo/saida/slide-01.png`).
 - Drive: criar pasta e subir PNG funcionam; **compartilhar "qualquer pessoa com o link" foi negado pelo sistema de permissões** (não contornei). Para usar o Drive como hospedagem pública, o Diego precisa permitir essa ação.
 - Canva: gera desenho com o kit "REDUZA TRIBUTOS" (id kAGY_QavaAc) e exporta PNG, mas o download do arquivo exportado é **bloqueado pelo proxy** (export-download.canva.com) e a prévia veio em branco; por isso o render principal é o Chromium. NÃO SEI se a fonte do kit é a Bookman.

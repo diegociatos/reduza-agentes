@@ -14,8 +14,11 @@ Criado em 07/12/2026 depois da cobrança do Diego: "você está postando uma coi
 4. **Cara de IA ou de banco de imagem?** Proibido: foto de aperto de mão, pastas, balança, colunas, calculadora, setas 3D. Só tipografia, cartões, números e diagramas simples feitos no próprio `render.js`.
 5. **Registro:** grave em `posts/AAAA-MM-DD/qa.md` a nota de cada item, o que corrigiu e a frase "revisado slide a slide". Sem esse arquivo, a peça não é agendada.
 
-## Identidade (decisão de 07/12/2026, vale sobre o que está escrito antes)
-Preto `#0B0B0C` com dourado `#C9A227` / `#E8C766`, texto creme `#F5F2EA`, alerta `#EF6B57` só para risco. Títulos em Bookman (URW Bookman na nuvem; Bookman Antiqua quando houver o arquivo), resto em Inter. Logo real no rodapé. **O fundo creme da primeira proposta foi descartado**: ficou parecendo documento e não combina com a grade que o perfil já tem.
+## Identidade e formato (decisão de 07/12/2026: referência @grupoplanning; vale sobre o que está escrito antes)
+Formato copiado da @grupoplanning (copia-se o **formato**, nunca texto, arte, slogan ou foto; análise completa em `estrategia/referencia-grupoplanning.md`):
+- **Capa:** título em CAIXA ALTA, até 12 palavras, ocupando 60% ou mais da arte; **uma** palavra de destaque em dourado itálico; dado gigante quando existir; etiqueta no topo ("ATENÇÃO, EMPRESÁRIO", "PRAZO"; "URGENTE" só para fato do dia, em dourado cheio); rodapé fixo "Entenda na legenda →".
+- **Miolo (6 a 8 slides):** slide 2 = o problema em 1 frase; slide 3 = dado ou regra; **pelo menos 1 tabela** (2 a 3 colunas, até 5 linhas, linhas finas douradas); 1 gancho de cotidiano por post; 1 pergunta-metáfora por semana; **penúltimo = prova real** (sem nome de cliente e sem valor de causa); último = **um** CTA.
+Visual: fundo preto `#0B0B0C`, texto creme, destaque dourado `#C9A227`/`#E8C766`, **nunca vermelho** (nem na letra, nem na etiqueta). **Fonte Book Antiqua** (a fonte da marca) nos títulos e Inter no resto. Logo real no rodapé. O fundo creme da primeira proposta foi descartado.
 
 ## Limites que o QA automático não pega
 Foto ruim, frase confusa, argumento fraco, número errado. Isso é o passo 2 e 3: olhe e pense.

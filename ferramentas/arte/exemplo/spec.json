@@ -2,38 +2,59 @@
  "slides": [
   {
    "tipo": "capa",
-   "etiqueta": "Decisão da Receita",
-   "pagina": "01/03",
-   "titulo": "Incorporou uma empresa? ==O crédito judicial dela== pode ser seu.",
-   "apoio": "A Receita aceitou. Mas **habilite o crédito antes** de compensar."
+   "etiqueta": "Atenção, empresário",
+   "titulo": "Incorporou uma empresa? O ==crédito== judicial dela pode ser seu.",
+   "fonte": "Fonte: Solução de Consulta Cosit 226/2026 (DOU 04/12/2026)"
   },
   {
    "tipo": "miolo",
-   "etiqueta": "O risco",
-   "pagina": "02/03",
-   "titulo": "Sem habilitar, a compensação não vale.",
-   "corpo": "",
-   "cartoes": [
-    {
-     "rotulo": "Crédito herdado",
-     "valor": "R$ 500 mil"
-    },
-    {
-     "rotulo": "Tributos federais",
-     "valor": "R$ 50 mil por mês"
-    }
-   ],
-   "resultado": "Habilitado, o crédito cobre cerca de ==10 meses== de guias.",
-   "destaque": "Compensou antes de habilitar? A Receita pode não aceitar.",
-   "fonte": "Exemplo com valores hipotéticos. IN RFB 2.055/2021, art. 102."
+   "etiqueta": "O dado",
+   "pagina": "02/04",
+   "titulo": "Um exemplo hipotético de caixa.",
+   "dado": "10 meses",
+   "corpo": "de guias federais cobertos por **R$ 500 mil** de crédito, com **R$ 50 mil** de tributos por mês.",
+   "destaque": "Só vale depois de habilitar o crédito.",
+   "fonte": "Valores hipotéticos. IN RFB 2.055/2021, art. 102."
+  },
+  {
+   "tipo": "miolo",
+   "etiqueta": "Passo a passo",
+   "pagina": "03/04",
+   "titulo": "O que conferir antes de compensar.",
+   "tabela": {
+    "colunas": [
+     "Passo",
+     "O que conferir",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Sucessão comprovada",
+      "CC art. 1.116"
+     ],
+     [
+      "2",
+      "Habilitar o crédito",
+      "IN RFB 2.055"
+     ],
+     [
+      "3",
+      "Só então compensar",
+      "Art. 102 a 105"
+     ]
+    ],
+    "fonteNaUltima": true
+   },
+   "fonte": "Conferir cada base na fonte oficial antes de publicar.",
+   "destaque": "Sem habilitar, a compensação não é recebida."
   },
   {
    "tipo": "cta",
-   "pagina": "03/03",
+   "pagina": "04/04",
    "titulo": "Vai incorporar uma empresa?",
    "corpo": "Mapeie os créditos judiciais **antes de assinar**.",
-   "chamada": "Fale com a equipe técnica da Reduza Tributos",
-   "secundario": "Salve este post"
+   "chamada": "Fale com a equipe técnica da Reduza Tributos"
   }
  ]
 }

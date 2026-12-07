@@ -8,51 +8,63 @@ const logo = fs.readFileSync(path.join(__dirname, 'assets/logo-reduza-header.png
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b class=al>$1</b>').replace(/==(.+?)==/g, '<span class=ou>$1</span>');
 const CSS = `*{margin:0;box-sizing:border-box}
-:root{--preto:#0B0B0C;--creme:#F5F2EA;--ouro:#C9A227;--ouroclaro:#E8C766;--alerta:#EF6B57;--aux:#B9B2A4}
+:root{--preto:#0B0B0C;--creme:#F5F2EA;--ouro:#C9A227;--ouroclaro:#E8C766;--aux:#B9B2A4}
 body{width:1080px;height:1350px;background:#0B0B0C;color:var(--creme);position:relative;overflow:hidden;font-family:'Inter',sans-serif}
 .bg{position:absolute;inset:0;background:radial-gradient(900px 700px at 100% 0%,rgba(201,162,39,.20),transparent 60%),radial-gradient(800px 600px at 0% 100%,rgba(201,162,39,.10),transparent 60%),#0B0B0C}
 .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,162,39,.38)}
-.mark{position:absolute;right:-110px;bottom:120px;width:760px;opacity:.07}
-.serif{font-family:'Bookman Antiqua','Bookman Old Style','URW Bookman','DejaVu Serif',serif;font-weight:700}
-.head{position:absolute;left:90px;right:90px;top:84px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ouroclaro)}
-.head i{font-style:normal;color:var(--aux);letter-spacing:.04em}
-.rule{position:absolute;left:90px;top:140px;width:120px;height:4px;background:linear-gradient(90deg,var(--ouroclaro),var(--ouro))}
-.main{position:absolute;left:90px;right:90px;top:200px;bottom:210px;display:flex;flex-direction:column}
+.serif{font-family:'Book Antiqua','Palatino Linotype','P052','Palatino','DejaVu Serif',serif;font-weight:700}
+.head{position:absolute;left:90px;right:90px;top:80px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ouroclaro)}
+.head i{font-style:normal;color:var(--aux);letter-spacing:.04em;text-transform:none}
+.chip{display:inline-block;padding:10px 22px;border:2px solid var(--ouro);letter-spacing:.14em}
+.chip.cheio{background:linear-gradient(90deg,#E8C766,#C9A227);color:#14100A;border-color:transparent}
+.main{position:absolute;left:90px;right:90px;top:170px;bottom:210px;display:flex;flex-direction:column}
 .foot{position:absolute;left:90px;right:90px;bottom:70px;display:flex;justify-content:space-between;align-items:center;border-top:1.5px solid rgba(201,162,39,.38);padding-top:26px}
-.foot img{height:92px}.foot span{font-size:28px;font-weight:500;letter-spacing:.05em;color:var(--creme)}
-h1,h2{color:var(--creme);letter-spacing:-.01em}.ou{background:linear-gradient(90deg,#F1D783,#C9A227);-webkit-background-clip:text;color:transparent}
-.al{color:var(--alerta);font-weight:700}
+.foot img{height:92px}.foot span{font-size:28px;font-weight:600;letter-spacing:.1em;color:var(--ouroclaro);text-transform:uppercase}
+h1,h2{color:var(--creme)}
+.ou{background:linear-gradient(90deg,#F1D783,#C9A227);-webkit-background-clip:text;color:transparent;font-style:italic}
+.al{color:var(--ouroclaro);font-weight:700}
 .p{font-size:44px;line-height:1.36;color:#E9E4D8}.src{font-size:28px;line-height:1.35;color:var(--aux)}
-.pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
+.dado{white-space:nowrap;font-size:230px;line-height:1;font-weight:700;background:linear-gradient(90deg,#F1D783,#C9A227);-webkit-background-clip:text;color:transparent;letter-spacing:-.02em}
+.dado-r{font-size:44px;line-height:1.3;color:#E9E4D8;margin-top:14px}
 .card{border:1.5px solid rgba(201,162,39,.45);background:rgba(255,255,255,.035);border-left:8px solid var(--ouro);padding:24px 34px;margin-bottom:22px}
-.card small{display:block;font-size:28px;color:var(--aux);letter-spacing:.02em}.card b{display:block;font-size:76px;line-height:1.05;font-weight:700;color:var(--ouroclaro)}
+.card small{display:block;font-size:28px;color:var(--aux)}.card b{display:block;font-size:76px;line-height:1.05;font-weight:700;color:var(--ouroclaro)}
 .res{border:2px solid var(--ouro);background:rgba(201,162,39,.12);padding:26px 34px;font-size:44px;line-height:1.25;font-weight:600}
-.warn{border-left:8px solid var(--alerta);padding:6px 0 6px 30px;font-size:42px;line-height:1.3;font-weight:600;color:var(--creme)}
+.warn{margin-top:34px;border-left:8px solid var(--ouro);padding:6px 0 6px 30px;font-size:42px;line-height:1.3;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th{font-size:28px;letter-spacing:.1em;text-transform:uppercase;color:var(--ouroclaro);text-align:left;padding:0 18px 16px 0;border-bottom:3px solid var(--ouro);font-weight:600}
+td{font-size:42px;line-height:1.25;padding:36px 18px 36px 0;border-bottom:1.5px solid rgba(201,162,39,.4);vertical-align:top;color:#E9E4D8}
+td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}td.src2{font-size:30px;color:var(--aux)}
+.pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
 .wa{display:flex;align-items:center;gap:30px;border:2px solid var(--ouro);background:rgba(201,162,39,.10);padding:34px 40px;border-radius:20px}
-.wa svg{width:84px;height:84px;flex:none}.wa div{font-size:30px;color:var(--aux)}.wa strong{display:block;font-size:58px;color:var(--ouroclaro);letter-spacing:.01em}`;
-const WA = `<svg viewBox="0 0 64 64"><path d="M32 6C17.6 6 6 17.4 6 31.5c0 4.7 1.3 9.1 3.6 12.9L6 58l14-3.5c3.6 1.9 7.6 3 11.9 3C46.4 57.5 58 46.1 58 32S46.4 6 32 6z" fill="none" stroke="#C9A227" stroke-width="4"/><path d="M24 20c1 0 2 0 2.6 1.4l1.8 4c.3.8.1 1.5-.5 2.2l-1.2 1.3c1.8 3.4 4.4 5.9 7.9 7.7l1.5-1.6c.6-.6 1.3-.8 2.1-.4l4 1.9c1 .5 1.2 1.3.9 2.4-.5 2.4-2.8 4.2-5.5 4C27 40.800 19.200 31.700 19.500 25.400 19.600 22.300 21.700 20 24 20z" fill="#E8C766"/></svg>`;
+.wa svg{width:84px;height:84px;flex:none}.wa div{font-size:30px;color:var(--aux)}.wa strong{display:block;font-size:58px;color:var(--ouroclaro)}`;
+const WA = `<svg viewBox="0 0 64 64"><path d="M32 6C17.6 6 6 17.4 6 31.5c0 4.7 1.3 9.1 3.6 12.9L6 58l14-3.5c3.6 1.9 7.6 3 11.9 3C46.400 57.500 58 46.100 58 32S46.400 6 32 6z" fill="none" stroke="#C9A227" stroke-width="4"/><path d="M24 20c1 0 2 0 2.6 1.4l1.8 4c.3.8.1 1.5-.5 2.2l-1.2 1.3c1.8 3.4 4.4 5.9 7.9 7.7l1.5-1.6c.6-.6 1.3-.8 2.1-.4l4 1.9c1 .5 1.2 1.3.9 2.4-.5 2.4-2.8 4.2-5.5 4C27 40.8 19.2 31.7 19.5 25.4 19.6 22.3 21.700 20 24 20z" fill="#E8C766"/></svg>`;
 const frame = body => `<div class=bg></div><div class=frame></div>${body}`;
-const head = (s) => `<div class=head><span>${esc(s.etiqueta)}</span><i>${esc(s.pagina || '')}</i></div><div class=rule></div>`;
-const foot = `<div class=foot><img src="data:image/png;base64,${logo}"><span>@reduzatributos</span></div>`;
+const chip = e => `<span class="chip ${/^urgente/i.test(e) ? 'cheio' : ''}">${esc(e)}</span>`;
+const head = s => `<div class=head>${chip(s.etiqueta)}<i>${esc(s.pagina || '@reduzatributos')}</i></div>`;
+const foot = (txt = 'Entenda na legenda →') => `<div class=foot><img src="data:image/png;base64,${logo}"><span>${esc(txt)}</span></div>`;
+const tabela = t => `<table><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${t.linhas.map(l => `<tr>${l.map((c, i) => `<td class="${i === l.length - 1 && t.fonteNaUltima ? 'src2' : ''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+// Formato de referência: @grupoplanning (formato, nunca texto/arte): título enorme em caixa alta, 1 palavra de destaque, dado gigante, tabela, "Entenda na legenda".
 const T = {
-  capa: s => frame(`${head(s)}<div class=main style="justify-content:space-between">
-    <h1 class=serif style="font-size:94px;line-height:1.1;margin-top:30px">${rich(s.titulo)}</h1>
-    <div><div class=p style="margin-bottom:44px">${rich(s.apoio)}</div><span class=pill>Entenda →</span></div></div>${foot}`),
+  capa: s => frame(`${head(s)}<div class=main style="justify-content:center">
+    ${s.dado ? `<div class=dado>${esc(s.dado)}</div>` : ''}
+    <h1 class=serif id=fit style="font-size:120px;line-height:1.06;text-transform:uppercase;letter-spacing:-.005em">${rich(s.titulo)}</h1></div>
+    ${s.fonte ? `<div class=src style="position:absolute;left:90px;right:90px;bottom:204px">${esc(s.fonte)}</div>` : ''}${foot()}`),
   miolo: s => frame(`${head(s)}<div class=main>
-    <h2 class=serif style="font-size:66px;line-height:1.14;margin:26px 0 34px">${rich(s.titulo)}</h2>
-    ${s.corpo ? `<div class=p style="margin-bottom:34px">${rich(s.corpo)}</div>` : ''}
+    <h2 class=serif style="font-size:64px;line-height:1.14;margin:30px 0 34px">${rich(s.titulo)}</h2>
+    ${s.dado ? `<div class=dado>${esc(s.dado)}</div><div class=dado-r>${rich(s.corpo || '')}</div>` : (s.corpo ? `<div class=p style="margin-bottom:34px">${rich(s.corpo)}</div>` : '')}
+    ${s.tabela ? tabela(s.tabela) : ''}
     ${(s.cartoes || []).map(c => `<div class=card><small>${esc(c.rotulo)}</small><b>${esc(c.valor)}</b></div>`).join('')}
     ${s.resultado ? `<div class=res>${rich(s.resultado)}</div>` : ''}
     <div style="flex:1"></div>${s.destaque ? `<div class=warn>${rich(s.destaque)}</div>` : ''}
-    ${s.fonte ? `<div class=src style="margin-top:26px">${esc(s.fonte)}</div>` : ''}</div>${foot}`),
+    ${s.fonte ? `<div class=src style="margin-top:26px">${esc(s.fonte)}</div>` : ''}</div>${foot('Arraste →')}`),
   estatico: s => frame(`${head(s)}<div class=main>
-    <h1 class=serif style="font-size:80px;line-height:1.12;margin:26px 0 40px">${rich(s.titulo)}</h1>
-    <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>${s.fonte ? `<div class=src>${esc(s.fonte)}</div>` : ''}</div>${foot}`),
+    <h1 class=serif style="font-size:84px;line-height:1.1;margin:30px 0 40px;text-transform:uppercase">${rich(s.titulo)}</h1>
+    <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>${s.fonte ? `<div class=src>${esc(s.fonte)}</div>` : ''}</div>${foot()}`),
   cta: s => frame(`${head({ etiqueta: s.etiqueta || 'Próximo passo', pagina: s.pagina })}<div class=main>
-    <h2 class=serif style="font-size:76px;line-height:1.12;margin:26px 0 34px">${rich(s.titulo)}</h2>
-    <div class=p>${rich(s.corpo)}</div>${s.secundario ? `<div style="margin-top:40px"><span class=pill>${esc(s.secundario)}</span></div>` : ''}<div style="flex:1"></div>
+    <h2 class=serif style="font-size:76px;line-height:1.12;margin:30px 0 34px">${rich(s.titulo)}</h2>
+    <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>
     <div class=wa>${WA}<div>${esc(s.chamada || 'Fale com a equipe técnica')}<strong>${esc(s.contato || '(31) 99712-9789')}</strong></div></div>
-    <div class=src style="margin-top:26px">${esc(s.rodape || 'Conteúdo informativo; cada caso exige análise individual.')}</div></div>${foot}`),
+    <div class=src style="margin-top:26px">${esc(s.rodape || 'Conteúdo informativo; cada caso exige análise individual.')}</div></div>${foot('@reduzatributos')}`),
 };
 // ---- QA automático (executado no navegador) ----
 const QA = () => {
@@ -91,7 +103,7 @@ const QA = () => {
   let i = 1, ruim = 0; const rel = [];
   for (const s of spec.slides) {
     if (!T[s.tipo]) throw new Error('tipo desconhecido: ' + s.tipo);
-    await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready);
+    await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready); await p.evaluate(() => { const d = document.querySelector('.dado'); if (d) { let g = 230; while (d.scrollWidth > 900 && g > 90) { g -= 6; d.style.fontSize = g + 'px'; } } const h = document.getElementById('fit'); if (h) { let f = 124; h.style.fontSize = f + 'px'; while (h.getBoundingClientRect().height > (document.querySelector('.dado') ? 520 : 780) && f > 60) { f -= 4; h.style.fontSize = f + 'px'; } } });
     const q = await p.evaluate(QA); const f = path.join(out, `slide-${String(i++).padStart(2, '0')}.png`);
     await p.screenshot({ path: f }); rel.push({ arquivo: f, ...q }); if (q.erros.length) ruim++;
     console.log(f, q.erros.length ? 'REPROVADO ' + JSON.stringify(q.erros) : 'QA ok', q.avisos.length ? 'avisos ' + JSON.stringify(q.avisos) : '', q.palavras + ' palavras');
