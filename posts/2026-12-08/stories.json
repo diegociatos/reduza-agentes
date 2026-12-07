@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você confere o cálculo antes de pagar uma cobrança fiscal?","opcaoA":"Sempre","opcaoB":"Raramente","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Para conferir","titulo":"Numa cobrança fiscal, confira:","dado":"5 itens","corpo":"base, alíquota, período, multa e juros.","fonte":"Veja o post de hoje no feed.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Quem confere o seu cálculo.","foto":"retrato-pessoa3","pos":"50% 12%","corpo":"Conta no papel, fonte oficial.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Próximo passo","titulo":"Recebeu uma cobrança fiscal?","corpo":"Envie os documentos e veja o caminho **antes de pagar**.","chamada":"Fale com a equipe técnica"}
+]}
