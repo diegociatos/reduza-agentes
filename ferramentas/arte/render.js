@@ -6,7 +6,8 @@ const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const { personagem, PERSONAGENS } = require('./personagens');
 const FOTO = process.env.FOTO_EQUIPE || '/home/user/reduza-tributos/assets-privados/equipe/equipe-reduza.png';
-const foto = () => 'data:image/png;base64,' + fs.readFileSync(FOTO).toString('base64');
+const DIRFOTO = path.dirname(FOTO);
+const foto = (id) => 'data:image/png;base64,' + fs.readFileSync(!id || id === true || id === 'equipe' ? FOTO : path.join(DIRFOTO, id + '.png')).toString('base64');
 const logo = fs.readFileSync(path.join(__dirname, 'assets/logo-reduza-header.png')).toString('base64');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b class=al>$1</b>').replace(/==(.+?)==/g, '<span class=ou>$1</span>');
@@ -41,7 +42,7 @@ td:first-child{font-weight:700;color:var(--ouroclaro);width:120px}td.src2{font-s
 .badge{width:280px;height:340px;flex:none;border-radius:50%/45%;background:radial-gradient(circle at 50% 38%,#4a3b14,#14110a);overflow:hidden;display:flex;align-items:flex-end;border:3px solid #C9A227}
 .fala{flex:1;border:2px solid var(--ouro);background:rgba(201,162,39,.10);border-radius:24px 24px 24px 4px;padding:24px 28px;margin-bottom:40px}
 .fala small{display:block;font-size:28px;font-weight:600;letter-spacing:.06em;color:var(--ouroclaro);margin-bottom:10px;text-transform:uppercase}.fala div{font-size:40px;line-height:1.28;color:#F5F2EA}
-.fotobox{position:relative;width:100%;height:410px;border:3px solid var(--ouro);border-radius:18px;overflow:hidden;margin-bottom:34px}.fotobox img{width:100%;height:100%;object-fit:cover;object-position:50% 26%;filter:contrast(1.04) saturate(.92)}.fotobox .leg{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(11,11,12,.92),rgba(11,11,12,0));padding:46px 28px 20px;font-size:30px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ouroclaro)}
+.fotobox{position:relative;width:100%;height:410px;border:3px solid var(--ouro);border-radius:18px;overflow:hidden;margin-bottom:34px}.fotobox img{width:100%;height:100%;object-fit:cover;object-position:50% 26%;filter:contrast(1.04) saturate(.92)}.fotobox.pb img{filter:grayscale(1) contrast(1.08) brightness(.95)}.fotobox .leg{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(11,11,12,.92),rgba(11,11,12,0));padding:46px 28px 20px;font-size:30px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ouroclaro)}
 .av{width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid var(--ouro);background:#2a220c;display:inline-flex;align-items:flex-end;vertical-align:middle;margin-left:18px}
 .pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
 .wa{display:flex;align-items:center;gap:30px;border:2px solid var(--ouro);background:rgba(201,162,39,.10);padding:34px 40px;border-radius:20px}
@@ -59,7 +60,7 @@ const T = {
   capa: s => frame(`${head({ ...s, personagem: null })}<div class=main style="justify-content:${s.personagem || s.foto ? 'flex-start' : 'center'};${s.personagem || s.foto ? 'padding-top:30px' : ''}">
     ${s.dado ? `<div class=dado>${esc(s.dado)}</div>` : ''}
     <h1 class=serif id=fit style="font-size:120px;line-height:1.06;text-transform:uppercase;letter-spacing:-.005em">${rich(s.titulo)}</h1></div>
-    ${s.foto ? `<div class=row style="display:block"><div class=fotobox><img src="${foto()}"><div class=leg>${esc(s.legenda || 'Equipe Reduza Tributos')}</div></div></div>` : ''}${s.personagem ? fala(s, s.fala) : ''}
+    ${s.foto ? `<div class=row style="display:block"><div class="fotobox ${s.pb ? 'pb' : ''}" style="${s.alturaFoto ? 'height:' + s.alturaFoto + 'px' : ''}"><img src="${foto(s.foto)}" style="object-position:${s.pos || '50% 26%'}"><div class=leg>${esc(s.legenda || 'Equipe Reduza Tributos')}</div></div></div>` : ''}${s.personagem ? fala(s, s.fala) : ''}
     ${s.fonte && !s.personagem && !s.foto ? `<div class=src style="position:absolute;left:90px;right:90px;bottom:204px">${esc(s.fonte)}</div>` : ''}${foot()}`),
   miolo: s => frame(`${head(s)}<div class=main>
     <h2 class=serif style="font-size:64px;line-height:1.14;margin:30px 0 34px">${rich(s.titulo)}</h2>
@@ -75,6 +76,10 @@ const T = {
   equipe: s => frame(`${head(s)}<div class=main>
     <h2 class=serif style="font-size:66px;line-height:1.12;margin:30px 0 34px">${rich(s.titulo)}</h2>
     <div class=fotobox style="height:600px;margin-bottom:30px"><img src="${foto()}" style="object-position:50% 24%"><div class=leg>${esc(s.legenda || 'Equipe Reduza Tributos')}</div></div>
+    <div class=p>${rich(s.corpo || '')}</div><div style="flex:1"></div>${s.fonte ? `<div class=src style="margin-top:30px">${esc(s.fonte)}</div>` : ''}</div>${foot('Arraste →')}`),
+  pessoa: s => frame(`${head(s)}<div class=main>
+    <h2 class=serif style="font-size:64px;line-height:1.12;margin:30px 0 30px">${rich(s.titulo)}</h2>
+    <div class="fotobox ${s.pb ? 'pb' : ''}" style="height:640px;margin-bottom:30px"><img src="${foto(s.foto)}" style="object-position:${s.pos || '50% 14%'}"><div class=leg>${esc(s.legenda || 'Equipe Reduza Tributos')}</div></div>
     <div class=p>${rich(s.corpo || '')}</div><div style="flex:1"></div>${s.fonte ? `<div class=src style="margin-top:30px">${esc(s.fonte)}</div>` : ''}</div>${foot('Arraste →')}`),
   cta: s => frame(`${head({ etiqueta: s.etiqueta || 'Próximo passo', pagina: s.pagina })}<div class=main>
     <h2 class=serif style="font-size:76px;line-height:1.12;margin:30px 0 34px">${rich(s.titulo)}</h2>

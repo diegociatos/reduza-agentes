@@ -1,0 +1,25 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "etiqueta": "Atenção, empresário",
+   "titulo": "Incorporou uma empresa? O ==crédito== judicial dela pode ser seu.",
+   "foto": "retrato-bracos",
+   "pb": true,
+   "alturaFoto": 560,
+   "pos": "50% 8%",
+   "legenda": "Equipe Reduza Tributos"
+  },
+  {
+   "tipo": "pessoa",
+   "etiqueta": "Quem responde por você",
+   "pagina": "05/06",
+   "titulo": "Quem confere o seu caso.",
+   "foto": "retrato-mesa",
+   "pos": "50% 12%",
+   "legenda": "Equipe Reduza Tributos",
+   "corpo": "Análise por escrito, com fonte oficial.",
+   "fonte": "Conteúdo informativo; cada caso exige análise individual."
+  }
+ ]
+}

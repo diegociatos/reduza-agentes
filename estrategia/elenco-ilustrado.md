@@ -23,3 +23,8 @@ Uso no gabarito: campo `"personagem": "lia"` no JSON do slide (avatar pequeno no
 - No gabarito: capa com `"foto": true` (retrato em moldura dourada abaixo do título, 1 de cada 3 capas, como a referência) e slide `"tipo": "equipe"` ("Quem responde por você", penúltimo slide).
 - **Pendente (não inventar):** nome e função reais de cada pessoa (hoje a legenda é só "Equipe Reduza Tributos") e **termo de autorização de uso de imagem de cada pessoa** (LGPD). A confirmação de que são pessoas reais da equipe é do Diego; não tenho como verificar.
 - Não commitar prévias que contenham a foto no repositório público (as prévias ficam em `midia-privada/`, ignorada pelo git, até serem agendadas).
+
+## Retratos individuais (enviados pelo Diego em 07/12/2026)
+- Dois retratos da mesma pessoa (mesa com painel Reduza; braços cruzados em fundo escuro), guardados em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/equipe/retrato-mesa.png` e `retrato-bracos.png`.
+- Capa com retrato em P&B e moldura dourada (como a referência, 1 em cada 3 capas): `{"tipo":"capa","foto":"retrato-bracos","pb":true,"alturaFoto":560,"pos":"50% 8%"}`. Slide de apresentação: `{"tipo":"pessoa","foto":"retrato-mesa","legenda":"..."}`.
+- **Nome e função desta pessoa não foram informados; a legenda usa só "Equipe Reduza Tributos". Não escrever nome, cargo, OAB ou título sem o Diego informar.**
