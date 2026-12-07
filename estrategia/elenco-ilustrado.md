@@ -48,3 +48,6 @@ Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo
 ## Retrato da pessoa 4 (enviado em 07/12/2026)
 `retrato-pessoa4.png` (privado, mesma branch): retrato de óculos e barba, braços cruzados, painel da Reduza ao fundo. Uso: capa com retrato (`"foto":"retrato-pessoa4","pos":"50% 6%"`), bastidor, "quem responde por você". Nome e função **não informados**.
 **Biblioteca privada hoje:** foto da equipe (6 pessoas), 2 retratos da pessoa 1 (mesa, braços cruzados), 6 fotos da pessoa 2, retrato da pessoa 3 e retrato da pessoa 4. Faltam nome e função de todos.
+
+## Retrato da pessoa 5 (enviado em 07/12/2026)
+`retrato-pessoa5.png` (privado, mesma branch): retrato de óculos, cabelo longo, braços cruzados, painel da Reduza ao fundo. Uso: capa com retrato (`"foto":"retrato-pessoa5","pos":"50% 6%"`), bastidor, "quem responde por você". Nome e função **não informados**.
