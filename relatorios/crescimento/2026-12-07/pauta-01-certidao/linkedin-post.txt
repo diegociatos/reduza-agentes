@@ -1,0 +1,25 @@
+Sua empresa precisa de certidão negativa em 15 dias e o sistema diz que há pendências.
+
+O erro mais comum é ligar para o contador e perguntar "quanto é a dívida e como parcelo?".
+
+A pergunta que vem antes: qual pendência trava a certidão, e em qual órgão?
+
+Na prática, a conferência segue esta ordem:
+
+1. Débito declarado e não pago na Receita
+2. Inscrição em dívida ativa na PGFN
+3. Declaração omissa ou com erro
+4. Parcelamento atrasado ou rescindido
+5. Certidão estadual, municipal ou do FGTS, se o contrato exigir
+
+Depois vem a escolha entre pagar, parcelar, garantir ou discutir. Cada caminho muda o caixa e os efeitos sobre a certidão de forma diferente, e parcelar pode implicar confissão da dívida.
+
+Um exemplo hipotético: dívida de R$ 600.000, sem juros, em 60 parcelas, dá R$ 10.000 por mês. Contra um contrato de R$ 1,2 milhão por ano, são 10% do valor do contrato. A parcela real tem juros e depende da modalidade, então a conta serve para comparar cenários.
+
+Antes de pagar qualquer coisa, confira também se o valor cobrado está certo. Erro de base, alíquota, período, multa e juros aparece com mais frequência do que se imagina.
+
+Leve para a reunião: quem aponta a pendência, a fase do débito, o prazo do contrato e quanto o caixa suporta por mês.
+
+Conteúdo informativo; cada caso exige análise individual.
+
+Na sua empresa, a certidão já travou uma renovação de contrato ou uma licitação?
