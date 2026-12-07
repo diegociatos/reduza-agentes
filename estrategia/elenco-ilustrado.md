@@ -44,3 +44,7 @@ Guardadas em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/
 ## Retrato da pessoa 3 (enviado em 07/12/2026)
 `retrato-pessoa3.png` (privado, mesma branch): retrato sorrindo com o painel da Reduza ao fundo, camiseta da Reduza. Uso: capa com retrato em cor (`"foto":"retrato-pessoa3","pos":"50% 14%"`), posts de bastidor e "quem responde por você". Nome e função **não informados**; legenda só "Equipe Reduza Tributos".
 Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo** da moldura da foto (não sobre ela), para nunca cobrir rosto ou logo da camiseta.
+
+## Retrato da pessoa 4 (enviado em 07/12/2026)
+`retrato-pessoa4.png` (privado, mesma branch): retrato de óculos e barba, braços cruzados, painel da Reduza ao fundo. Uso: capa com retrato (`"foto":"retrato-pessoa4","pos":"50% 6%"`), bastidor, "quem responde por você". Nome e função **não informados**.
+**Biblioteca privada hoje:** foto da equipe (6 pessoas), 2 retratos da pessoa 1 (mesa, braços cruzados), 6 fotos da pessoa 2, retrato da pessoa 3 e retrato da pessoa 4. Faltam nome e função de todos.
