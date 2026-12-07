@@ -54,3 +54,6 @@ Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo
 
 ## Retrato da pessoa 6 (enviado em 07/12/2026)
 `retrato-pessoa6.png` (privado, mesma branch): retrato de barba, braços cruzados, painel da Reduza ao fundo. Uso: capa com retrato (`"foto":"retrato-pessoa6","pos":"50% 6%"`), bastidor, "quem responde por você". Nome e função **não informados**.
+
+## Foto da equipe trabalhando (enviada em 07/12/2026)
+`equipe-trabalho.png` (privada, mesma branch, 1536x1024): seis pessoas analisando documentos e notebooks, painel da Reduza ao fundo. Uso: slide "Como analisamos" (`{"tipo":"pessoa","foto":"equipe-trabalho","pos":"50% 30%"}`), meio do carrossel de explicação, CTA. Testada e aprovada no QA (formato horizontal encaixa bem na moldura). Atenção ao texto: a foto sugere "a equipe analisa em conjunto"; só afirmar isso se for verdade na prática da Reduza. Legenda: "Equipe Reduza Tributos".
