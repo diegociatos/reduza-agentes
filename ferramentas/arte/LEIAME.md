@@ -4,7 +4,8 @@
 
 Nada depende do computador do Diego. Fluxo:
 1. Anexe e clone `diegociatos/diegociatos-agentes` (privado, só leitura; tem a Book Antiqua em `fontes/`), depois `sh ferramentas/arte/instalar-fontes.sh` (uma vez por sessão nova). **Não copie a fonte para este repositório: ele é público.**
-2. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = destaque dourado itálico (uma só palavra na capa), `**texto**` = negrito dourado; no `miolo`: `dado`, `tabela`, `cartoes`, `resultado`, `destaque`; `secundario` no `cta`).
+2. Para usar a foto da equipe: `git clone --depth 1 -b claude/assets-equipe https://github.com/diegociatos/reduza-tributos /home/user/reduza-tributos` (repositório privado). Campos: capa `"foto": true`, slide `"tipo": "equipe"`; personagens `"personagem"`. Prévias com a foto não vão para o repositório público.
+2b. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = destaque dourado itálico (uma só palavra na capa), `**texto**` = negrito dourado; no `miolo`: `dado`, `tabela`, `cartoes`, `resultado`, `destaque`; `secundario` no `cta`).
 3. `NODE_PATH=$(npm root -g) node ferramentas/arte/render.js spec.json midia/AAAA-MM-DD` gera `slide-01.png`... em 1080x1350. **Abra cada PNG (Read) e confira** texto cortado, português e número.
 4. Peça aprovada pela checagem do `nuvem/COMUM.md`: `git add midia/AAAA-MM-DD && git commit && git push`. O repositório `reduza-agentes` é **público**, então o arquivo vira URL pública: `https://raw.githubusercontent.com/diegociatos/reduza-agentes/<branch>/midia/AAAA-MM-DD/slide-01.png`. Confira `curl -sI` = 200 antes de agendar.
 5. Agende no Metricool (marca 7463430) com essas URLs.

@@ -17,3 +17,9 @@ Uso no gabarito: campo `"personagem": "lia"` no JSON do slide (avatar pequeno no
 3. **A fala é do conteúdo** (explicação, alerta, convite). Quem responde ao cliente é a equipe técnica real da Reduza, no WhatsApp.
 4. **Os mesmos 4**, sem trocar traços (cor de pele, cabelo, óculos, terno com broche dourado). Um personagem por post; revezar conforme o tema da tabela acima.
 5. **Equipe real, quando o Diego quiser:** fotos reais e autorizadas dos sócios e colaboradores (com nome e função verdadeiros) entram no lugar ou ao lado, em posts de bastidor e "quem responde por você". O gabarito aceita trocar o SVG por foto com recorte oval e moldura dourada. Precisa de fotos e autorização.
+
+## Equipe real (foto enviada pelo Diego em 07/12/2026; uso autorizado por ele)
+- Foto com 6 pessoas, guardada **fora do repositório público**: `reduza-tributos`, branch `claude/assets-equipe`, pasta `assets-privados/equipe/` (não é publicada no site). O gabarito a lê de `/home/user/reduza-tributos/assets-privados/equipe/equipe-reduza.png` (variável `FOTO_EQUIPE` troca o caminho).
+- No gabarito: capa com `"foto": true` (retrato em moldura dourada abaixo do título, 1 de cada 3 capas, como a referência) e slide `"tipo": "equipe"` ("Quem responde por você", penúltimo slide).
+- **Pendente (não inventar):** nome e função reais de cada pessoa (hoje a legenda é só "Equipe Reduza Tributos") e **termo de autorização de uso de imagem de cada pessoa** (LGPD). A confirmação de que são pessoas reais da equipe é do Diego; não tenho como verificar.
+- Não commitar prévias que contenham a foto no repositório público (as prévias ficam em `midia-privada/`, ignorada pelo git, até serem agendadas).
