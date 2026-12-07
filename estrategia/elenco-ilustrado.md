@@ -40,3 +40,7 @@ Guardadas em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/
 | `pessoa2-atelie` | retrato em um ateliê de alfaiataria | bastidor, post de "feito sob medida" (cena não é a de um escritório: não usar para sugerir sede) |
 | `pessoa2-microfone` | close gravando com microfone | vídeo/podcast, Reel |
 **Nome e função NÃO informados.** A legenda é só "Equipe Reduza Tributos". Não escrever nome, cargo, OAB ou título; não usar a foto "ateliê" ou "microfone" para dizer que é local ou programa que não existam. Prévias com rosto ficam fora do repositório público.
+
+## Retrato da pessoa 3 (enviado em 07/12/2026)
+`retrato-pessoa3.png` (privado, mesma branch): retrato sorrindo com o painel da Reduza ao fundo, camiseta da Reduza. Uso: capa com retrato em cor (`"foto":"retrato-pessoa3","pos":"50% 14%"`), posts de bastidor e "quem responde por você". Nome e função **não informados**; legenda só "Equipe Reduza Tributos".
+Ajuste de layout (07/12): a legenda "Equipe Reduza Tributos" agora fica **abaixo** da moldura da foto (não sobre ela), para nunca cobrir rosto ou logo da camiseta.
