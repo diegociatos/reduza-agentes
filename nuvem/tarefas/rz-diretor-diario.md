@@ -22,6 +22,9 @@ Nada disso é fato de desempenho: são metas para testar. Duas semanas sem melho
 ## Portão de qualidade da arte (obrigatório)
 Nenhuma peça é agendada sem passar por `ferramentas/arte/PORTAO-DE-QUALIDADE.md` (QA automático, olhar cada PNG, nota ≥ 8/10 e `posts/AAAA-MM-DD/qa.md`). Se não passar, não posta: marque bloqueado e corrija. Postar arte feia é falha do diretor.
 
+## Banco de fotos da equipe (uso livre pelo diretor, decisão do Diego em 07/12/2026: "estou mandando imagens para você utilizar quando precisar")
+Fotos reais e autorizadas (segundo o Diego) em `reduza-tributos`, branch `claude/assets-equipe`, `assets-privados/equipe/` (privado). Para usar: `git clone --depth 1 -b claude/assets-equipe https://github.com/diegociatos/reduza-tributos /home/user/reduza-tributos`. Rodízio, mapa por tema e regras (legenda só "Equipe Reduza Tributos", sem nome/cargo até o Diego informar; prévias com rosto nunca no repositório público): `estrategia/elenco-ilustrado.md`. Capa com retrato em 1 de cada 3 capas.
+
 ## Ferramentas 100% nuvem (sem depender do computador do Diego)
 Arte e publicação: siga `ferramentas/arte/LEIAME.md` (fontes, render, URL pública pelo GitHub, Metricool). Antes de produzir arte numa sessão nova: `sh ferramentas/arte/instalar-fontes.sh`. Site: `git push` na `main` do `reduza-tributos` faz o deploy (Cloudflare Pages). Wrangler e Supabase CLI não estão instalados e não há token; não tente. Drive público e download do Canva estão bloqueados; não contorne.
 
