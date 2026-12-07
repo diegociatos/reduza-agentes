@@ -1,8 +1,10 @@
 # Arte e publicação 100% na nuvem (testado em 07/12/2026)
+**Antes de qualquer postagem: `PORTAO-DE-QUALIDADE.md`.** O render faz QA automático e reprova texto pequeno, cortado, sobreposto ou com mais de 40 palavras.
+
 
 Nada depende do computador do Diego. Fluxo:
 1. `sh ferramentas/arte/instalar-fontes.sh` (uma vez por sessão nova; instala a URW Bookman).
-2. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = dourado, `**texto**` = vermelho de risco).
+2. Escreva um JSON (modelo: `exemplo/spec.json`; tipos: `capa`, `miolo`, `estatico`, `cta`; **no máximo 40 palavras por slide**; `==texto==` = dourado, `**texto**` = alerta (coral) só para risco; tipos com `cartoes`, `resultado`, `destaque` no `miolo`; `secundario` no `cta`).
 3. `NODE_PATH=$(npm root -g) node ferramentas/arte/render.js spec.json midia/AAAA-MM-DD` gera `slide-01.png`... em 1080x1350. **Abra cada PNG (Read) e confira** texto cortado, português e número.
 4. Peça aprovada pela checagem do `nuvem/COMUM.md`: `git add midia/AAAA-MM-DD && git commit && git push`. O repositório `reduza-agentes` é **público**, então o arquivo vira URL pública: `https://raw.githubusercontent.com/diegociatos/reduza-agentes/<branch>/midia/AAAA-MM-DD/slide-01.png`. Confira `curl -sI` = 200 antes de agendar.
 5. Agende no Metricool (marca 7463430) com essas URLs.

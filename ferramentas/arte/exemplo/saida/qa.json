@@ -1,0 +1,20 @@
+[
+ {
+  "arquivo": "exemplo/saida/slide-01.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 22
+ },
+ {
+  "arquivo": "exemplo/saida/slide-02.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 37
+ },
+ {
+  "arquivo": "exemplo/saida/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 25
+ }
+]

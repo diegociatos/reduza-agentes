@@ -1,50 +1,100 @@
-// Renderiza slides 1080x1350 da Reduza (Instagram 4:5) a partir de um JSON. Roda 100% na nuvem (Chromium).
+// Renderiza slides 1080x1350 da Reduza (Instagram 4:5) a partir de um JSON, com QA automático. 100% na nuvem (Chromium).
 // Uso: NODE_PATH=$(npm root -g) node render.js especificacao.json pasta-de-saida
-// Especificação: { "slides": [ { "tipo": "capa|miolo|cta|estatico", ... } ] }  (ver exemplo/spec.json)
+// Saída: slide-NN.png + qa.json. Código de saída 1 se QUALQUER slide reprovar no QA automático.
+// O QA automático NÃO substitui a conferência visual (Read em cada PNG): ver LEIAME.md.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const logo = fs.readFileSync(path.join(__dirname, 'assets/logo-reduza-header.png')).toString('base64');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b class=r>$1</b>').replace(/==(.+?)==/g, '<span class=g>$1</span>');
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b class=al>$1</b>').replace(/==(.+?)==/g, '<span class=ou>$1</span>');
 const CSS = `*{margin:0;box-sizing:border-box}
-:root{--preto:#0B0B0C;--creme:#F5F2EA;--ouro:#C9A227;--ouroesc:#7A5E10;--verm:#A81E12;--corpo:#3A3833;--aux:#6E6A62}
-body{width:1080px;height:1350px;background:var(--creme);color:var(--preto);position:relative;overflow:hidden;font-family:'Inter',sans-serif}
+:root{--preto:#0B0B0C;--creme:#F5F2EA;--ouro:#C9A227;--ouroclaro:#E8C766;--alerta:#EF6B57;--aux:#B9B2A4}
+body{width:1080px;height:1350px;background:#0B0B0C;color:var(--creme);position:relative;overflow:hidden;font-family:'Inter',sans-serif}
+.bg{position:absolute;inset:0;background:radial-gradient(900px 700px at 100% 0%,rgba(201,162,39,.20),transparent 60%),radial-gradient(800px 600px at 0% 100%,rgba(201,162,39,.10),transparent 60%),#0B0B0C}
+.frame{position:absolute;inset:36px;border:1.5px solid rgba(201,162,39,.38)}
+.mark{position:absolute;right:-110px;bottom:120px;width:760px;opacity:.07}
 .serif{font-family:'Bookman Antiqua','Bookman Old Style','URW Bookman','DejaVu Serif',serif;font-weight:700}
-.eb{position:absolute;left:90px;top:84px;font-size:28px;font-weight:600;letter-spacing:.16em;color:var(--ouroesc);text-transform:uppercase}
-.pg{position:absolute;right:90px;top:84px;font-size:28px;font-weight:600;color:var(--aux)}
-.band{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--preto);border-top:3px solid var(--ouro);display:flex;align-items:center;justify-content:space-between;padding:0 90px}
-.band img{height:104px}.band span{color:var(--creme);font-size:28px;font-weight:500;letter-spacing:.04em}
-.src{position:absolute;left:90px;right:90px;bottom:182px;font-size:28px;color:var(--aux)}
-.r{color:var(--verm)}.g{color:var(--ouroesc)}
-.t{position:absolute;left:90px;right:90px}.b{position:absolute;left:90px;right:90px;font-size:44px;line-height:1.38;color:var(--corpo)}
-.box{position:absolute;left:90px;right:90px;border-left:10px solid var(--verm);padding:6px 0 6px 32px;font-size:42px;line-height:1.3;font-weight:600}
-.btn{position:absolute;left:90px;font-size:32px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--preto);color:var(--creme);padding:22px 38px;border-radius:8px}`;
-const band = `<div class=band><img src="data:image/png;base64,${logo}"><span>@reduzatributos</span></div>`;
+.head{position:absolute;left:90px;right:90px;top:84px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ouroclaro)}
+.head i{font-style:normal;color:var(--aux);letter-spacing:.04em}
+.rule{position:absolute;left:90px;top:140px;width:120px;height:4px;background:linear-gradient(90deg,var(--ouroclaro),var(--ouro))}
+.main{position:absolute;left:90px;right:90px;top:200px;bottom:210px;display:flex;flex-direction:column}
+.foot{position:absolute;left:90px;right:90px;bottom:70px;display:flex;justify-content:space-between;align-items:center;border-top:1.5px solid rgba(201,162,39,.38);padding-top:26px}
+.foot img{height:92px}.foot span{font-size:28px;font-weight:500;letter-spacing:.05em;color:var(--creme)}
+h1,h2{color:var(--creme);letter-spacing:-.01em}.ou{background:linear-gradient(90deg,#F1D783,#C9A227);-webkit-background-clip:text;color:transparent}
+.al{color:var(--alerta);font-weight:700}
+.p{font-size:44px;line-height:1.36;color:#E9E4D8}.src{font-size:28px;line-height:1.35;color:var(--aux)}
+.pill{display:inline-block;border:2px solid var(--ouro);color:var(--ouroclaro);font-size:32px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:20px 40px;border-radius:999px}
+.card{border:1.5px solid rgba(201,162,39,.45);background:rgba(255,255,255,.035);border-left:8px solid var(--ouro);padding:24px 34px;margin-bottom:22px}
+.card small{display:block;font-size:28px;color:var(--aux);letter-spacing:.02em}.card b{display:block;font-size:76px;line-height:1.05;font-weight:700;color:var(--ouroclaro)}
+.res{border:2px solid var(--ouro);background:rgba(201,162,39,.12);padding:26px 34px;font-size:44px;line-height:1.25;font-weight:600}
+.warn{border-left:8px solid var(--alerta);padding:6px 0 6px 30px;font-size:42px;line-height:1.3;font-weight:600;color:var(--creme)}
+.wa{display:flex;align-items:center;gap:30px;border:2px solid var(--ouro);background:rgba(201,162,39,.10);padding:34px 40px;border-radius:20px}
+.wa svg{width:84px;height:84px;flex:none}.wa div{font-size:30px;color:var(--aux)}.wa strong{display:block;font-size:58px;color:var(--ouroclaro);letter-spacing:.01em}`;
+const WA = `<svg viewBox="0 0 64 64"><path d="M32 6C17.6 6 6 17.4 6 31.5c0 4.7 1.3 9.1 3.6 12.9L6 58l14-3.5c3.6 1.9 7.6 3 11.9 3C46.4 57.5 58 46.1 58 32S46.4 6 32 6z" fill="none" stroke="#C9A227" stroke-width="4"/><path d="M24 20c1 0 2 0 2.6 1.4l1.8 4c.3.8.1 1.5-.5 2.2l-1.2 1.3c1.8 3.4 4.4 5.9 7.9 7.7l1.5-1.6c.6-.6 1.3-.8 2.1-.4l4 1.9c1 .5 1.2 1.3.9 2.4-.5 2.4-2.8 4.2-5.5 4C27 40.800 19.200 31.700 19.500 25.400 19.600 22.300 21.700 20 24 20z" fill="#E8C766"/></svg>`;
+const frame = body => `<div class=bg></div><div class=frame></div>${body}`;
+const head = (s) => `<div class=head><span>${esc(s.etiqueta)}</span><i>${esc(s.pagina || '')}</i></div><div class=rule></div>`;
+const foot = `<div class=foot><img src="data:image/png;base64,${logo}"><span>@reduzatributos</span></div>`;
 const T = {
-  capa: s => `<div class=eb>${esc(s.etiqueta)}</div><h1 class="t serif" style="top:190px;font-size:88px;line-height:1.12">${rich(s.titulo)}</h1>
-   <div class=b style="top:800px;right:110px">${rich(s.apoio)}</div><div class=btn style="top:1030px">Entenda →</div>${band}`,
-  miolo: s => `<div class=eb>${esc(s.etiqueta)}</div><div class=pg>${esc(s.pagina)}</div>
-   <h2 class="t serif" style="top:170px;font-size:68px;line-height:1.14">${rich(s.titulo)}</h2>
-   <div class=b style="top:500px">${rich(s.corpo)}</div>${s.destaque ? `<div class=box style="top:880px">${rich(s.destaque)}</div>` : ''}
-   <div class=src>${esc(s.fonte)}</div>${band}`,
-  estatico: s => `<div class=eb>${esc(s.etiqueta)}</div><h1 class="t serif" style="top:190px;font-size:80px;line-height:1.14">${rich(s.titulo)}</h1>
-   <div class=b style="top:760px">${rich(s.corpo)}</div><div class=src>${esc(s.fonte)}</div>${band}`,
-  cta: s => `<div class=eb>${esc(s.etiqueta || 'Próximo passo')}</div><div class=pg>${esc(s.pagina)}</div>
-   <h2 class="t serif" style="top:190px;font-size:76px;line-height:1.14">${rich(s.titulo)}</h2>
-   <div class=b style="top:560px">${rich(s.corpo)}</div>
-   <div class=box style="top:800px;border-left-color:var(--ouro)">${rich(s.contato || 'WhatsApp (31) 99712-9789')}</div>
-   <div class=src>${esc(s.rodape || 'Conteúdo informativo; cada caso exige análise individual.')}</div>${band}`,
+  capa: s => frame(`${head(s)}<div class=main style="justify-content:space-between">
+    <h1 class=serif style="font-size:94px;line-height:1.1;margin-top:30px">${rich(s.titulo)}</h1>
+    <div><div class=p style="margin-bottom:44px">${rich(s.apoio)}</div><span class=pill>Entenda →</span></div></div>${foot}`),
+  miolo: s => frame(`${head(s)}<div class=main>
+    <h2 class=serif style="font-size:66px;line-height:1.14;margin:26px 0 34px">${rich(s.titulo)}</h2>
+    ${s.corpo ? `<div class=p style="margin-bottom:34px">${rich(s.corpo)}</div>` : ''}
+    ${(s.cartoes || []).map(c => `<div class=card><small>${esc(c.rotulo)}</small><b>${esc(c.valor)}</b></div>`).join('')}
+    ${s.resultado ? `<div class=res>${rich(s.resultado)}</div>` : ''}
+    <div style="flex:1"></div>${s.destaque ? `<div class=warn>${rich(s.destaque)}</div>` : ''}
+    ${s.fonte ? `<div class=src style="margin-top:26px">${esc(s.fonte)}</div>` : ''}</div>${foot}`),
+  estatico: s => frame(`${head(s)}<div class=main>
+    <h1 class=serif style="font-size:80px;line-height:1.12;margin:26px 0 40px">${rich(s.titulo)}</h1>
+    <div class=p>${rich(s.corpo)}</div><div style="flex:1"></div>${s.fonte ? `<div class=src>${esc(s.fonte)}</div>` : ''}</div>${foot}`),
+  cta: s => frame(`${head({ etiqueta: s.etiqueta || 'Próximo passo', pagina: s.pagina })}<div class=main>
+    <h2 class=serif style="font-size:76px;line-height:1.12;margin:26px 0 34px">${rich(s.titulo)}</h2>
+    <div class=p>${rich(s.corpo)}</div>${s.secundario ? `<div style="margin-top:40px"><span class=pill>${esc(s.secundario)}</span></div>` : ''}<div style="flex:1"></div>
+    <div class=wa>${WA}<div>${esc(s.chamada || 'Fale com a equipe técnica')}<strong>${esc(s.contato || '(31) 99712-9789')}</strong></div></div>
+    <div class=src style="margin-top:26px">${esc(s.rodape || 'Conteúdo informativo; cada caso exige análise individual.')}</div></div>${foot}`),
+};
+// ---- QA automático (executado no navegador) ----
+const QA = () => {
+  const out = { erros: [], avisos: [], palavras: 0 };
+  const lum = c => { const m = c.match(/[\d.]+/g).map(Number); const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(m[0]) + .7152 * f(m[1]) + .0722 * f(m[2]); };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+  const rects = [];
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let n; const seen = new Set();
+  while ((n = walker.nextNode())) {
+    const t = n.textContent.trim(); if (!t) continue; const el = n.parentElement;
+    if (el.closest('svg')) continue;
+    const r = document.createRange(); r.selectNodeContents(n); const b = r.getBoundingClientRect();
+    const cs = getComputedStyle(el); const fs = parseFloat(cs.fontSize);
+    if (!el.closest('.head,.foot,.src')) out.palavras += t.split(/\s+/).length;
+    if (fs < 28) out.erros.push(`fonte ${fs}px < 28px: "${t.slice(0, 30)}"`);
+    if (b.left < 36 || b.right > 1044 || b.top < 36 || b.bottom > 1314) out.erros.push(`texto fora da moldura: "${t.slice(0, 30)}"`);
+    if (el.scrollWidth > el.clientWidth + 2 && cs.overflow !== 'visible') out.erros.push(`texto cortado: "${t.slice(0, 30)}"`);
+    let bg = null, e = el; while (e && !bg) { const c = getComputedStyle(e).backgroundColor; if (c && !/rgba?\(0, 0, 0, 0\)/.test(c)) bg = c; e = e.parentElement; }
+    bg = bg || 'rgb(11,11,12)'; let col = cs.color; if (/rgba?\(0, 0, 0, 0\)/.test(col) || cs.webkitTextFillColor === 'rgba(0, 0, 0, 0)') col = 'rgb(232,199,102)';
+    const need = fs >= 48 || (fs >= 37 && cs.fontWeight >= 700) ? 3 : 4.5; const rt = ratio(col, 'rgb(11,11,12)');
+    if (rt < need && !/rgba/.test(bg)) out.avisos.push(`contraste ${rt.toFixed(1)}:1 baixo: "${t.slice(0, 30)}"`);
+    const key = Math.round(b.top) + ':' + Math.round(b.left); if (!seen.has(key)) { seen.add(key); rects.push({ b, t, blk: el.closest('h1,h2,.p,.pill,.card,.res,.warn,.wa,.head,.foot,.src') }); }
+  }
+  for (let i = 0; i < rects.length; i++) for (let j = i + 1; j < rects.length; j++) {
+    if (rects[i].blk === rects[j].blk) continue; const a = rects[i].b, c = rects[j].b, ix = Math.min(a.right, c.right) - Math.max(a.left, c.left), iy = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top);
+    if (ix > 6 && iy > 10) out.erros.push(`textos sobrepostos: "${rects[i].t.slice(0, 20)}" e "${rects[j].t.slice(0, 20)}"`);
+  }
+  if (out.palavras > 40) out.erros.push(`${out.palavras} palavras (máx. 40 por slide)`);
+  return out;
 };
 (async () => {
   const [spec, out] = [JSON.parse(fs.readFileSync(process.argv[2])), process.argv[3] || 'saida'];
   fs.mkdirSync(out, { recursive: true });
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
-  let i = 1;
+  let i = 1, ruim = 0; const rel = [];
   for (const s of spec.slides) {
     if (!T[s.tipo]) throw new Error('tipo desconhecido: ' + s.tipo);
     await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready);
-    const f = path.join(out, `slide-${String(i++).padStart(2, '0')}.png`);
-    await p.screenshot({ path: f }); console.log(f);
+    const q = await p.evaluate(QA); const f = path.join(out, `slide-${String(i++).padStart(2, '0')}.png`);
+    await p.screenshot({ path: f }); rel.push({ arquivo: f, ...q }); if (q.erros.length) ruim++;
+    console.log(f, q.erros.length ? 'REPROVADO ' + JSON.stringify(q.erros) : 'QA ok', q.avisos.length ? 'avisos ' + JSON.stringify(q.avisos) : '', q.palavras + ' palavras');
   }
-  await b.close();
+  fs.writeFileSync(path.join(out, 'qa.json'), JSON.stringify(rel, null, 1)); await b.close(); process.exit(ruim ? 1 : 0);
 })();

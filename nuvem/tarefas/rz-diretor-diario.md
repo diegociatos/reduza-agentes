@@ -19,13 +19,16 @@ Continua com o Diego (só proposta): gastar dinheiro ou créditos pagos, anúnci
 | Blog | Artigo do site | 3 por semana | hoje: último em 01/12 |
 Nada disso é fato de desempenho: são metas para testar. Duas semanas sem melhora = muda o formato (uma variável por vez).
 
+## Portão de qualidade da arte (obrigatório)
+Nenhuma peça é agendada sem passar por `ferramentas/arte/PORTAO-DE-QUALIDADE.md` (QA automático, olhar cada PNG, nota ≥ 8/10 e `posts/AAAA-MM-DD/qa.md`). Se não passar, não posta: marque bloqueado e corrija. Postar arte feia é falha do diretor.
+
 ## Ferramentas 100% nuvem (sem depender do computador do Diego)
 Arte e publicação: siga `ferramentas/arte/LEIAME.md` (fontes, render, URL pública pelo GitHub, Metricool). Antes de produzir arte numa sessão nova: `sh ferramentas/arte/instalar-fontes.sh`. Site: `git push` na `main` do `reduza-tributos` faz o deploy (Cloudflare Pages). Wrangler e Supabase CLI não estão instalados e não há token; não tente. Drive público e download do Canva estão bloqueados; não contorne.
 
 ## Rotina diária
 ### Manhã (~07h19, plano e produção)
 1. `getBrandSettings` (confirma 7463430) e `getScheduledPosts` dos próximos 3 dias (fila).
-2. Fila vazia ou abaixo da meta: **produza e agende hoje** o que falta (pasta `posts/AAAA-MM-DD/`), só se passar a checagem do `COMUM.md`. Sem fonte oficial verificada, deixe pronto, marque **bloqueado** e diga o motivo.
+2. Fila vazia ou abaixo da meta: **produza e agende hoje** o que falta (pasta `posts/AAAA-MM-DD/`), só se passar a checagem do `COMUM.md` **e o portão de qualidade da arte**. Sem fonte oficial verificada, deixe pronto, marque **bloqueado** e diga o motivo.
 3. Notícia nova: pesquise (WebSearch, modo standard) Receita, PGFN, DOU, STF, STJ, CARF e CGIBS das últimas 48 h. Anote só o que tiver fonte primária ou marque "NÃO CONFIRMADO em fonte primária". Escolha 1 para virar estático ou carrossel e indique a página do site de destino.
 4. Grave o plano do dia em `relatorios/diretor/diario/AAAA-MM-DD.md` (seção "Plano").
 
