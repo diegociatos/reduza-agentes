@@ -33,3 +33,12 @@ Protocolo e metas: `nuvem/tarefas/rz-diretor-diario.md`. Relatórios: `relatorio
 
 ## Atualização de 07/12/2026 (noite): equipe assume as redes a partir de 08/12
 Produção diária 06h30 (`rz-producao-diaria`), monitor 10h13/14h13/17h13 (`rz-monitor`), diretor manhã 07h19, **cobranças 12h47 e 16h23**, noite 18h43. Ids no registro abaixo.
+| Rotina (todas nesta sessão da Reduza, fuso São Paulo) | Quando | Id |
+|---|---|---|
+| Produção e agendamento do dia | 06h30 | `trig_01Gy82tg2vfQpUYkMst9rfFV` |
+| Monitor de notícias e story na hora | 10h13, 14h13, 17h13 | `trig_01QMn8ya91TF6K4tLYfjj4YR` |
+| Diretor, manhã | 07h19 | `trig_01Je7s8eTEi2YFVrxuXK7CUY` |
+| Diretor cobra | 12h47 | `trig_01BhT7VaYFbbeT4DLBE12YjG` |
+| Diretor cobra (tarde) | 16h23 | ver `list_triggers` ("Reduza: diretor cobra (16h23)") |
+| Diretor, noite | 18h43 | `trig_013TH11ymcPLWBf7Vg3J78Lq` |
+Pausar tudo: `update_trigger` com `enabled=false` em cada id. Custo: NÃO SEI (medir na 1ª semana). Primeira rodada de produção: 07/12/2026 às 06h30.
