@@ -30,3 +30,6 @@ Duas rotinas disparam nesta mesma sessão da Reduza (não são sessões novas), 
 | Reduza: diretor, manhã | 07h19 | `trig_01Je7s8eTEi2YFVrxuXK7CUY` | fila, produção do que falta, notícia, plano do dia |
 | Reduza: diretor, noite | 18h43 | `trig_013TH11ymcPLWBf7Vg3J78Lq` | contagem do dia e da semana, notícia, relatório, ação de amanhã |
 Protocolo e metas: `nuvem/tarefas/rz-diretor-diario.md`. Relatórios: `relatorios/diretor/diario/`. As demais rotinas planejadas acima **continuam não criadas**. Para pausar: `update_trigger` com `enabled=false`. Custo: NÃO SEI (registrar na primeira semana).
+
+## Atualização de 07/12/2026 (noite): equipe assume as redes a partir de 08/12
+Produção diária 06h30 (`rz-producao-diaria`), monitor 10h13/14h13/17h13 (`rz-monitor`), diretor manhã 07h19, **cobranças 12h47 e 16h23**, noite 18h43. Ids no registro abaixo.

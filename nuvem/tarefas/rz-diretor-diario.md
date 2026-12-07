@@ -28,6 +28,10 @@ Fotos reais e autorizadas (segundo o Diego) em `reduza-tributos`, branch `claude
 ## Ferramentas 100% nuvem (sem depender do computador do Diego)
 Arte e publicação: siga `ferramentas/arte/LEIAME.md` (fontes, render, URL pública pelo GitHub, Metricool). Antes de produzir arte numa sessão nova: `sh ferramentas/arte/instalar-fontes.sh`. Site: `git push` na `main` do `reduza-tributos` faz o deploy (Cloudflare Pages). Wrangler e Supabase CLI não estão instalados e não há token; não tente. Drive público e download do Canva estão bloqueados; não contorne.
 
+## Rotinas do dia (a partir de 08/12/2026)
+06h30 produção e agendamento do dia (`rz-producao-diaria.md`) · 07h19 diretor manhã (fila, produção, notícia) · 10h13, 14h13, 17h13 monitor de notícias (`rz-monitor.md`) · 12h47 e 16h23 **diretor cobra**: conta o que deveria ter saído até agora (stories, feed) e **corrige na hora** (reagenda, produz o que faltou, escreve ordem à produção) · 18h43 diretor noite (relatório). Falha da produção = o diretor refaz o que faltou nessa rodada, sem esperar.
+Meta de stories: 5 a 6 por dia útil.
+
 ## Rotina diária
 ### Manhã (~07h19, plano e produção)
 1. `getBrandSettings` (confirma 7463430) e `getScheduledPosts` dos próximos 3 dias (fila).

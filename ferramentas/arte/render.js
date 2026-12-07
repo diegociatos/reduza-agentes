@@ -100,9 +100,10 @@ const QA = () => {
     if (el.closest('svg')) continue;
     const r = document.createRange(); r.selectNodeContents(n); const b = r.getBoundingClientRect();
     const cs = getComputedStyle(el); const fs = parseFloat(cs.fontSize);
+    if (innerHeight === 1920 && (b.top < 250 || b.bottom > 1600)) out.erros.push(`fora da zona segura do story: "${t.slice(0, 30)}"`);
     if (!el.closest('.head,.foot,.src')) out.palavras += t.split(/\s+/).length;
     if (fs < 28) out.erros.push(`fonte ${fs}px < 28px: "${t.slice(0, 30)}"`);
-    if (b.left < 36 || b.right > 1044 || b.top < 36 || b.bottom > 1314) out.erros.push(`texto fora da moldura: "${t.slice(0, 30)}"`);
+    if (b.left < 36 || b.right > 1044 || b.top < 36 || b.bottom > innerHeight - 36) out.erros.push(`texto fora da moldura: "${t.slice(0, 30)}"`);
     if (el.scrollWidth > el.clientWidth + 2 && cs.overflow !== 'visible') out.erros.push(`texto cortado: "${t.slice(0, 30)}"`);
     let bg = null, e = el; while (e && !bg) { const c = getComputedStyle(e).backgroundColor; if (c && !/rgba?\(0, 0, 0, 0\)/.test(c)) bg = c; e = e.parentElement; }
     bg = bg || 'rgb(11,11,12)'; let col = cs.color; if (/rgba?\(0, 0, 0, 0\)/.test(col) || cs.webkitTextFillColor === 'rgba(0, 0, 0, 0)') col = 'rgb(232,199,102)';
@@ -123,6 +124,16 @@ const QA = () => {
   if (out.palavras > 40) out.erros.push(`${out.palavras} palavras (máx. 40 por slide)`);
   return out;
 };
+const sHead = s => `<div class=head style="top:258px">${chip(s.etiqueta)}<i>@reduzatributos</i></div>`;
+const sFoot = txt => `<div class=foot style="bottom:330px"><img src="data:image/png;base64,${logo}"><span>${esc(txt || 'Veja mais no feed')}</span></div>`;
+const S = {
+  'story-noticia': s => frame(`${sHead(s)}<div class=main style="top:390px;bottom:520px"><h1 class=serif id=fit data-max="760" style="font-size:100px;line-height:1.08;text-transform:uppercase">${rich(s.titulo)}</h1><div style="flex:1"></div><div class=p>${rich(s.corpo || '')}</div>${s.fonte ? `<div class=src style="margin-top:24px">${esc(s.fonte)}</div>` : ''}</div>${sFoot(s.rodape)}`),
+  'story-dado': s => frame(`${sHead(s)}<div class=main style="top:420px;bottom:520px"><h2 class=serif style="font-size:64px;line-height:1.14;margin-bottom:40px">${rich(s.titulo)}</h2><div class=dado>${esc(s.dado)}</div><div class=dado-r>${rich(s.corpo || '')}</div><div style="flex:1"></div>${s.fonte ? `<div class=src>${esc(s.fonte)}</div>` : ''}</div>${sFoot(s.rodape)}`),
+  'story-pergunta': s => frame(`${sHead(s)}<div class=main style="top:420px;bottom:520px"><h1 class=serif id=fit data-max="620" style="font-size:90px;line-height:1.1">${rich(s.titulo)}</h1><div style="flex:1"></div><div style="display:flex;gap:24px;margin-bottom:34px"><span class=pill style="flex:1;text-align:center">${esc(s.opcaoA || 'Sim')}</span><span class=pill style="flex:1;text-align:center">${esc(s.opcaoB || 'Não')}</span></div><div class=p>${rich(s.corpo || 'Responda por mensagem direta.')}</div></div>${sFoot(s.rodape || 'Responda no direct')}`),
+  'story-equipe': s => frame(`${sHead(s)}<div class=main style="top:390px;bottom:520px"><h2 class=serif style="font-size:70px;line-height:1.12;margin-bottom:34px">${rich(s.titulo)}</h2><div class="fotobox ${s.pb ? 'pb' : ''}" style="height:700px"><img src="${foto(s.foto)}" style="object-position:${s.pos || '50% 20%'}"></div><div class=legfora>${esc(s.legenda || 'Equipe Reduza Tributos')}</div><div class=p style="font-size:42px">${rich(s.corpo || '')}</div></div>${sFoot(s.rodape)}`),
+  'story-cta': s => frame(`${sHead(s)}<div class=main style="top:420px;bottom:520px"><h1 class=serif id=fit data-max="560" style="font-size:88px;line-height:1.1">${rich(s.titulo)}</h1><div class=p style="margin-top:34px">${rich(s.corpo || '')}</div><div style="flex:1"></div><div class=wa>${WA}<div>${esc(s.chamada || 'Fale com a equipe técnica')}<strong>${esc(s.contato || '(31) 99712-9789')}</strong></div></div><div class=src style="margin-top:24px">${esc(s.rodape2 || 'Conteúdo informativo; cada caso exige análise individual.')}</div></div>${sFoot('@reduzatributos')}`),
+};
+Object.assign(T, S);
 (async () => {
   const [spec, out] = [JSON.parse(fs.readFileSync(process.argv[2])), process.argv[3] || 'saida'];
   fs.mkdirSync(out, { recursive: true });
@@ -130,7 +141,7 @@ const QA = () => {
   let i = 1, ruim = 0; const rel = [];
   for (const s of spec.slides) {
     if (!T[s.tipo]) throw new Error('tipo desconhecido: ' + s.tipo);
-    await p.setContent(`<style>${CSS}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready); await p.evaluate(() => { const d = document.querySelector('.dado'); if (d) { let g = 230; while (d.scrollWidth > 900 && g > 90) { g -= 6; d.style.fontSize = g + 'px'; } } const h = document.getElementById('fit'); if (h) { let f = 124; h.style.fontSize = f + 'px'; const row = document.querySelector('.row'); const lim = () => row ? row.getBoundingClientRect().top - 28 : null; while (((lim() !== null ? h.getBoundingClientRect().bottom > lim() : h.getBoundingClientRect().height > (document.querySelector('.dado') ? 520 : 780))) && f > 56) { f -= 4; h.style.fontSize = f + 'px'; } } });
+    const H = s.tipo.startsWith('story-') ? 1920 : 1350; await p.setViewportSize({ width: 1080, height: H }); await p.setContent(`<style>${CSS}body{height:${H}px}</style>${T[s.tipo](s)}`); await p.evaluate(() => document.fonts.ready); await p.evaluate(() => { const d = document.querySelector('.dado'); if (d) { let g = 230; while (d.scrollWidth > 900 && g > 90) { g -= 6; d.style.fontSize = g + 'px'; } } const h = document.getElementById('fit'); if (h) { let f = 124; h.style.fontSize = f + 'px'; const row = document.querySelector('.row'); const lim = () => row ? row.getBoundingClientRect().top - 28 : null; while (((lim() !== null ? h.getBoundingClientRect().bottom > lim() : h.getBoundingClientRect().height > (+h.dataset.max || (document.querySelector('.dado') ? 520 : 780)))) && f > 56) { f -= 4; h.style.fontSize = f + 'px'; } } });
     const q = await p.evaluate(QA); const f = path.join(out, `slide-${String(i++).padStart(2, '0')}.png`);
     await p.screenshot({ path: f }); rel.push({ arquivo: f, ...q }); if (q.erros.length) ruim++;
     console.log(f, q.erros.length ? 'REPROVADO ' + JSON.stringify(q.erros) : 'QA ok', q.avisos.length ? 'avisos ' + JSON.stringify(q.avisos) : '', q.palavras + ' palavras');

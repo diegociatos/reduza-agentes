@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "story-noticia",
+   "etiqueta": "Novidade",
+   "titulo": "Erros de boa-fé na reforma não terão multa em 2027.",
+   "corpo": "Veja como a Receita e o CGIBS regulamentaram a transição.",
+   "fonte": "Fonte a confirmar no DOU antes de publicar."
+  },
+  {
+   "tipo": "story-dado",
+   "etiqueta": "O dado",
+   "titulo": "Crédito herdado na incorporação.",
+   "dado": "10 meses",
+   "corpo": "de guias federais, no exemplo hipotético de **R$ 500 mil** de crédito.",
+   "fonte": "Valores hipotéticos."
+  },
+  {
+   "tipo": "story-equipe",
+   "etiqueta": "Bastidor",
+   "titulo": "Quem olha o seu caso.",
+   "foto": "equipe-trabalho",
+   "pos": "50% 30%",
+   "corpo": "Conferência em fonte oficial."
+  },
+  {
+   "tipo": "story-pergunta",
+   "etiqueta": "Pergunta",
+   "titulo": "Sua empresa já herdou um crédito judicial?",
+   "opcaoA": "Sim",
+   "opcaoB": "Não sei"
+  },
+  {
+   "tipo": "story-cta",
+   "etiqueta": "Próximo passo",
+   "titulo": "Vai incorporar uma empresa?",
+   "corpo": "Mapeie os créditos **antes de assinar**."
+  }
+ ]
+}
