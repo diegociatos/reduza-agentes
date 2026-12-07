@@ -1,0 +1,97 @@
+{
+ "slides": [
+  {
+   "tipo": "capafoto",
+   "etiqueta": "Atenção, empresário",
+   "titulo": "Dívida fiscal nem sempre ==barra== a certidão da empresa.",
+   "foto": "retrato-pessoa3",
+   "pos": "50% 8%",
+   "apoio": "A lei prevê 3 situações. Veja quais."
+  },
+  {
+   "tipo": "miolo",
+   "etiqueta": "A regra",
+   "pagina": "02/06",
+   "titulo": "A lei prevê três ==situações==.",
+   "dado": "3 casos",
+   "corpo": "em que a certidão positiva vale como negativa (CTN, art. 206).",
+   "destaque": "Débito não vencido, garantido ou suspenso.",
+   "fonte": "Fonte: Código Tributário Nacional, arts. 151 e 206.",
+   "tema": "claro"
+  },
+  {
+   "tipo": "miolo",
+   "etiqueta": "Em resumo",
+   "pagina": "03/06",
+   "titulo": "Cada situação tem a sua base.",
+   "tabela": {
+    "colunas": [
+     "Situação",
+     "Significa",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Não vencido",
+      "Prazo em curso",
+      "CTN 206"
+     ],
+     [
+      "Garantido",
+      "Penhora feita",
+      "CTN 206"
+     ],
+     [
+      "Suspenso",
+      "Cobrança suspensa",
+      "CTN 151"
+     ]
+    ],
+    "fonteNaUltima": true
+   },
+   "fonte": "Cada caso depende de requisitos e de prova.",
+   "tema": "escuro"
+  },
+  {
+   "tipo": "miolo",
+   "etiqueta": "Atenção",
+   "pagina": "04/06",
+   "titulo": "Parcelamento em dia ==suspende== a cobrança.",
+   "corpo": "",
+   "destaque": "Confira o valor cobrado antes de pagar.",
+   "fonte": "Fonte: CTN, art. 151, VI.",
+   "cartoes": [
+    {
+     "rotulo": "Parcelamento em dia",
+     "valor": "Cobrança suspensa"
+    },
+    {
+     "rotulo": "Parcela atrasada",
+     "valor": "Efeito em risco"
+    }
+   ],
+   "tema": "claro"
+  },
+  {
+   "tipo": "pessoa",
+   "etiqueta": "Quem responde por você",
+   "pagina": "05/06",
+   "titulo": "Antes de decidir, a equipe ==confere== o caso.",
+   "foto": "equipe-trabalho",
+   "pos": "50% 30%",
+   "legenda": "Equipe Reduza Tributos",
+   "corpo": "Levantamento por órgão, fase e valor.",
+   "fonte": "Conteúdo informativo; cada caso exige análise individual.",
+   "tema": "escuro"
+  },
+  {
+   "tipo": "cta",
+   "pagina": "06/06",
+   "titulo": "Sua empresa está sem ==certidão==?",
+   "corpo": "Conte o caso e veja o caminho **antes de pagar**.",
+   "secundario": "Salve este post",
+   "chamada": "Fale com a equipe técnica da Reduza Tributos",
+   "tema": "claro"
+  }
+ ]
+}

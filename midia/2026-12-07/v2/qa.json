@@ -1,0 +1,66 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Atenção, empresário\""
+  ],
+  "palavras": 18
+ },
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"A regra\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"A lei prevê três\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"em que a certidão positiva val\"",
+   "contraste 1.0:1 baixo: \"Débito não vencido, garantido \"",
+   "contraste 3.7:1 baixo: \"Fonte: Código Tributário Nacio\""
+  ],
+  "palavras": 25
+ },
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 26
+ },
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Atenção\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Parcelamento em dia\"",
+   "contraste 1.0:1 baixo: \"a cobrança.\"",
+   "contraste 3.7:1 baixo: \"Parcelamento em dia\"",
+   "contraste 3.7:1 baixo: \"Parcela atrasada\"",
+   "contraste 1.0:1 baixo: \"Confira o valor cobrado antes \"",
+   "contraste 3.7:1 baixo: \"Fonte: CTN, art. 151, VI.\""
+  ],
+  "palavras": 23
+ },
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 17
+ },
+ {
+  "arquivo": "../../midia/2026-12-07/v2/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Sua empresa está sem\"",
+   "contraste 1.0:1 baixo: \"?\"",
+   "contraste 1.7:1 baixo: \"Conte o caso e veja o caminho\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 27
+ }
+]
