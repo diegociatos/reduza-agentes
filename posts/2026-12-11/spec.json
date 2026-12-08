@@ -1,0 +1,8 @@
+{"slides":[
+ {"tipo":"capafoto","etiqueta":"Crédito tributário","titulo":"Sua empresa pode ter ==crédito== esquecido.","foto":"retrato-pessoa3","pos":"50% 8%","apoio":"Vale conferir."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Onde olhar","pagina":"02/06","titulo":"Quatro tributos para ==conferir==.","dado":"4","corpo":"tributos que costumam merecer revisão: PIS/COFINS, ICMS, INSS e IRPJ/CSLL.","destaque":"Empresas nessa situação costumam ter direito a analisar.","fonte":"Não é promessa de resultado."},
+ {"tipo":"miolo","tema":"escuro","etiqueta":"Em resumo","pagina":"03/06","titulo":"O que a análise ==cruza==.","tabela":{"colunas":["Item","O que se confere"],"linhas":[["Notas","Entradas e saídas"],["Apuração","Base e alíquota"],["Prazo","Janela de revisão"]]},"fonte":"Cada empresa tem um cenário diferente."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Antes de começar","pagina":"04/06","titulo":"Separe estes ==documentos==.","cartoes":[{"rotulo":"Documento 1","valor":"Notas fiscais"},{"rotulo":"Documento 2","valor":"Guias pagas"}],"resultado":"Com eles, a equipe consegue analisar.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"pessoa","tema":"escuro","etiqueta":"Quem responde por você","pagina":"05/06","titulo":"A equipe revisa a ==apuração==.","foto":"equipe-trabalho","pos":"50% 30%","legenda":"Equipe Reduza Tributos","corpo":"Revisão fiscal e auditoria tributária.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"cta","tema":"claro","pagina":"06/06","titulo":"Quer saber se vale ==analisar==?","corpo":"Envie o seu cenário e veja **por onde começar**.","secundario":"Salve este post","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}

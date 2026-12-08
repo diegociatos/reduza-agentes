@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa já revisou a apuração de tributos?","opcaoA":"Já","opcaoB":"Nunca","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-noticia","etiqueta":"Crédito tributário","titulo":"Há crédito esquecido?","corpo":"Veja onde conferir no feed.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A apuração é revisada passo a passo.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Notas, guias e prazos.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do crédito.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

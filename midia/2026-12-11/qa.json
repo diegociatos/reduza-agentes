@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-11/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Crédito tributário\""
+  ],
+  "palavras": 10
+ },
+ {
+  "arquivo": "../../midia/2026-12-11/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Onde olhar\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"Quatro tributos para\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"tributos que costumam merecer \"",
+   "contraste 1.0:1 baixo: \"Empresas nessa situação costum\"",
+   "contraste 3.7:1 baixo: \"Não é promessa de resultado.\""
+  ],
+  "palavras": 24
+ },
+ {
+  "arquivo": "../../midia/2026-12-11/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 23
+ },
+ {
+  "arquivo": "../../midia/2026-12-11/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Antes de começar\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Separe estes\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Documento 1\"",
+   "contraste 3.7:1 baixo: \"Documento 2\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 18
+ },
+ {
+  "arquivo": "../../midia/2026-12-11/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 14
+ },
+ {
+  "arquivo": "../../midia/2026-12-11/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer saber se vale\"",
+   "contraste 1.0:1 baixo: \"?\"",
+   "contraste 1.7:1 baixo: \"Envie o seu cenário e veja\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 26
+ }
+]

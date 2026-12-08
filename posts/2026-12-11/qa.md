@@ -1,0 +1,1 @@
+# QA 11/12: 6 slides + 4 stories sem REPROVADO, capa e slide 2 vistos. Nota 8/10. Sem número ou promessa; fatos genéricos (NÃO verificado em fonte oficial: lista de tributos vem de estrategia/posicionamento.md).
