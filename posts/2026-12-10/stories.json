@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa já negociou uma dívida fiscal?","opcaoA":"Já","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-noticia","etiqueta":"Dívida fiscal","titulo":"Transação não é parcelar.","corpo":"Entenda a diferença no feed.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"O débito é levantado por fase.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Ente, fase e natureza.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel da transação.","corpo":"Leve a dúvida ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}
