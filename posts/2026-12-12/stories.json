@@ -1,0 +1,5 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa guarda os comprovantes dos tributos pagos?","opcaoA":"Guarda","opcaoB":"Não sei","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Dúvida tributária? A equipe responde.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Envie sua pergunta por mensagem direta.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve os posts da semana.","corpo":"Leve as listas ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}
