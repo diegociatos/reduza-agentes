@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-15/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Simples Nacional\""
+  ],
+  "palavras": 15
+ },
+ {
+  "arquivo": "../../midia/2026-12-15/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"O prazo\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"A janela fecha em\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"é o último dia para cancelar a\"",
+   "contraste 1.0:1 baixo: \"20/12/2026 cai num domingo.\"",
+   "contraste 3.7:1 baixo: \"Fonte: Receita Federal, 2026. \""
+  ],
+  "palavras": 27
+ },
+ {
+  "arquivo": "../../midia/2026-12-15/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 19
+ },
+ {
+  "arquivo": "../../midia/2026-12-15/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Antes de decidir\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Duas perguntas para\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Pergunta 1\"",
+   "contraste 3.7:1 baixo: \"Pergunta 2\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 24
+ },
+ {
+  "arquivo": "../../midia/2026-12-15/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 12
+ },
+ {
+  "arquivo": "../../midia/2026-12-15/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer rever a sua\"",
+   "contraste 1.0:1 baixo: \"?\"",
+   "contraste 1.7:1 baixo: \"Veja o cenário\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 23
+ }
+]

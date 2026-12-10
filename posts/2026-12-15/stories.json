@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você sabe qual opção sua empresa fez para 2027?","opcaoA":"Sei","opcaoB":"Não sei","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Simples Nacional","titulo":"Prazo para cancelar opções:","dado":"20/12","corpo":"janela aberta desde 3/11.","fonte":"Fonte: Receita Federal, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Dois cenários, uma decisão.","foto":"equipe-trabalho","pos":"50% 30%","corpo":"A equipe simula o caixa de cada opção.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do prazo.","corpo":"Leve a dúvida ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

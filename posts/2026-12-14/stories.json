@@ -1,0 +1,7 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa já emite a NFS-e nacional?","opcaoA":"Já emito","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Nota fiscal","titulo":"Novo modelo da NFS-e nacional:","dado":"7/12","corpo":"data em que passou a valer, com regras da reforma.","fonte":"Fonte: Receita Federal, dez/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A emissão da nota passa por revisão.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Cadastro, alíquotas e dados.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-noticia","etiqueta":"Nota fiscal","titulo":"Sem IBS e CBS, há risco.","corpo":"A nota ainda não é rejeitada, mas a ausência já é desconformidade.","fonte":"Fonte: Receita Federal, dez/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel da NFS-e.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

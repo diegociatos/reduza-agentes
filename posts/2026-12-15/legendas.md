@@ -1,0 +1,1 @@
+IG 12:00: Última semana para rever a opção do Simples para 2027. As opções feitas para 2027 (ingresso no Simples e regime regular de IBS e CBS) podem ser canceladas até 20/12/2026, janela aberta desde 3/11. 20/12 cai num domingo: confirme no Portal do Simples. Antes de decidir, simule o impacto no caixa. WhatsApp (31) 99712-9789. Conteúdo informativo.

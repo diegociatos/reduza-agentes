@@ -1,0 +1,8 @@
+{"slides":[
+ {"tipo":"capafoto","etiqueta":"Simples Nacional","titulo":"Última semana para rever a ==opção== de 2027.","foto":"retrato-mesa","pos":"50% 10%","apoio":"O prazo termina em 20/12."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"O prazo","pagina":"02/06","titulo":"A janela fecha em ==20/12==.","dado":"20/12","corpo":"é o último dia para cancelar as opções feitas para 2027. A janela abriu em 3/11.","destaque":"20/12/2026 cai num domingo.","fonte":"Fonte: Receita Federal, 2026. Confirme no Portal do Simples."},
+ {"tipo":"miolo","tema":"escuro","etiqueta":"Em resumo","pagina":"03/06","titulo":"O que ainda pode ser ==cancelado==.","tabela":{"colunas":["Opção","Situação"],"linhas":[["Ingresso","Até 20/12"],["Regime regular","Até 20/12"],["Opção original","Encerrada"]]},"fonte":"Fonte: Receita Federal, 2026."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Antes de decidir","pagina":"04/06","titulo":"Duas perguntas para ==responder==.","cartoes":[{"rotulo":"Pergunta 1","valor":"Qual opção fiz?"},{"rotulo":"Pergunta 2","valor":"Qual o impacto no caixa?"}],"resultado":"Simule os dois cenários antes de cancelar.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"pessoa","tema":"escuro","etiqueta":"Quem responde por você","pagina":"05/06","titulo":"A equipe ==simula== os cenários.","foto":"equipe-trabalho","pos":"50% 30%","legenda":"Equipe Reduza Tributos","corpo":"Regime, caixa e prazos.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"cta","tema":"claro","pagina":"06/06","titulo":"Quer rever a sua ==opção==?","corpo":"Veja o cenário **antes de 20/12**.","secundario":"Salve este post","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}

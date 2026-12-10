@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-14/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Nota fiscal\""
+  ],
+  "palavras": 16
+ },
+ {
+  "arquivo": "../../midia/2026-12-14/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"O que mudou\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"Novo modelo desde\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"é a data em que o novo modelo \"",
+   "contraste 1.0:1 baixo: \"Sem dados de IBS e CBS, a nota\"",
+   "contraste 3.7:1 baixo: \"Fonte: Receita Federal, dez/20\""
+  ],
+  "palavras": 36
+ },
+ {
+  "arquivo": "../../midia/2026-12-14/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 29
+ },
+ {
+  "arquivo": "../../midia/2026-12-14/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Atenção\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Dados ausentes já são\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Até o fim de 2026\"",
+   "contraste 3.7:1 baixo: \"Mesmo assim\"",
+   "contraste 3.7:1 baixo: \"Fonte: Receita Federal, dez/20\""
+  ],
+  "palavras": 27
+ },
+ {
+  "arquivo": "../../midia/2026-12-14/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 15
+ },
+ {
+  "arquivo": "../../midia/2026-12-14/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer revisar a sua\"",
+   "contraste 1.0:1 baixo: \"de serviço?\"",
+   "contraste 1.7:1 baixo: \"Veja o cenário\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 24
+ }
+]
