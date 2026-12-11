@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa do Simples apura pelo regime de caixa?","opcaoA":"Sim","opcaoB":"Não sei","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Simples Nacional","titulo":"Corte do regime de caixa em 2026:","dado":"31/12","corpo":"valores não recebidos até a data entram na apuração de dezembro.","fonte":"Fonte: Receita Federal e CGSN, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"O fechamento do ano pede simulação.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Caixa, competência e prazos.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do fechamento.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

@@ -1,0 +1,1 @@
+# QA 17/12: peças sem REPROVADO no 1º render; capa/regra/cartões (16) e estático (17) vistos. Nota 8/10. Fatos: Receita Federal/CGSN 2026 e editais RFB 9 e 10/2026 (trechos de busca; proxy bloqueia páginas). Sem número inventado.

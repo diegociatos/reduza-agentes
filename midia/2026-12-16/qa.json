@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-16/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Simples Nacional\""
+  ],
+  "palavras": 18
+ },
+ {
+  "arquivo": "../../midia/2026-12-16/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"A regra\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"Corte em\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"é o limite: valores não recebi\"",
+   "contraste 1.0:1 baixo: \"Vale para quem apura pelo regi\"",
+   "contraste 3.7:1 baixo: \"Fonte: Receita Federal e CGSN,\""
+  ],
+  "palavras": 31
+ },
+ {
+  "arquivo": "../../midia/2026-12-16/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 24
+ },
+ {
+  "arquivo": "../../midia/2026-12-16/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Antes de fechar o ano\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Duas perguntas para\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Pergunta 1\"",
+   "contraste 3.7:1 baixo: \"Pergunta 2\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 23
+ },
+ {
+  "arquivo": "../../midia/2026-12-16/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 12
+ },
+ {
+  "arquivo": "../../midia/2026-12-16/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer simular o seu\"",
+   "contraste 1.0:1 baixo: \"?\"",
+   "contraste 1.7:1 baixo: \"Veja o cenário\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 23
+ }
+]

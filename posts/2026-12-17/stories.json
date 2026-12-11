@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você já conferiu os editais de transação?","opcaoA":"Já conferi","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Transação tributária","titulo":"Prazo de adesão aos editais:","dado":"30/12","corpo":"Editais RFB 9 e 10 de 2026, prorrogados.","fonte":"Fonte: Receita Federal e Fazenda, nov/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Antes de aderir, a equipe analisa o débito.","foto":"equipe-trabalho","pos":"50% 30%","corpo":"Ente, fase e natureza da dívida.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o post dos editais.","corpo":"Leve a dúvida ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}
