@@ -27,6 +27,43 @@
         </table>
       </div>
 
+      <h2 id="por-que-ha-imposto">Por que a empresa paga imposto de renda sobre dinheiro que é dela?</h2>
+      <p>É a dúvida mais comum, e ela tem uma resposta lógica. Quando a empresa paga um tributo a mais do que devia, ela não reconhece esse pagamento como uma perda definitiva. Na apuração do lucro real, o tributo pago foi tratado como dedução da receita ou como despesa, e isso <strong>reduziu o lucro e, com ele, o IRPJ e a CSLL daquele período</strong>. Se a empresa recupera depois o valor pago a mais, o ajuste desfaz a dedução: a despesa deixa de existir, o lucro volta a ser maior e o imposto sobre esse lucro precisa ser recolhido. A base é a regra geral do Código Tributário Nacional (art. 43), que tributa o acréscimo patrimonial, e a regra de que valores recuperados que haviam sido deduzidos retornam à base de cálculo. <!-- VERIFICAR: dispositivos que tratam da recuperação de custos e despesas na apuração do lucro real (Lei 4.506/1964, art. 44, e Lei 9.430/1996, art. 53, e o regulamento do imposto de renda vigente). --></p>
+
+      <h3>Um exemplo simples (valores hipotéticos)</h3>
+      <div class="tabela-rolagem">
+        <table>
+          <thead>
+            <tr><th>Etapa</th><th>O que acontece</th><th>Valor</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. Pagamento a maior</td><td>A empresa paga um tributo que não devia e o lança como dedução ou despesa</td><td>R$ 1.000</td></tr>
+            <tr><td>2. Efeito na época</td><td>O lucro caiu R$ 1.000 e o IRPJ/CSLL caiu até 34% desse valor</td><td class="sim">Imposto menor em até R$ 340</td></tr>
+            <tr><td>3. Recuperação</td><td>A empresa recupera os R$ 1.000 pagos a mais</td><td>R$ 1.000</td></tr>
+            <tr><td>4. Desfazendo a dedução</td><td>O valor volta ao lucro e o imposto que deixou de ser pago aparece</td><td class="nao">Imposto de até R$ 340</td></tr>
+            <tr><td>Resultado líquido</td><td>Recupera R$ 1.000 e devolve até R$ 340 de IRPJ/CSLL</td><td>Cerca de R$ 660</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ou seja: a tributação não é um bis in idem, e sim a devolução do benefício que a empresa teve quando deduziu o valor. O que a decisão do STJ discute é <strong>quando</strong> essa devolução deve acontecer.</p>
+
+      <h3>Quem paga: lucro real, lucro presumido e Simples</h3>
+      <div class="tabela-rolagem">
+        <table>
+          <thead>
+            <tr><th>Regime</th><th>Como funciona</th><th>O que pode acontecer com o crédito</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Lucro real</strong></td><td>O imposto incide sobre o lucro contábil ajustado. Tributos, custos e despesas são deduzidos.</td><td class="nao">É o regime em que o raciocínio acima mais se aplica: o tributo foi deduzido, então a recuperação volta à base. É o grupo mais afetado pela tese.</td></tr>
+            <tr><td><strong>Lucro presumido</strong></td><td>O imposto incide sobre uma margem presumida da receita bruta (por exemplo, 8% ou 32%). Custos e despesas não são deduzidos.</td><td>A discussão é diferente: como o tributo não foi deduzido, há argumento para não tributar a recuperação do principal, mas a Receita pode tratar o valor como receita em alguns casos. A aplicação da tese do STJ a esse regime precisa de análise própria. <!-- VERIFICAR: posição atual da Receita e da jurisprudência para indébito recuperado por empresa do lucro presumido; NÃO SEI se a tese do Tema 1.362 foi expressamente estendida a esse regime. --></td></tr>
+            <tr><td><strong>Simples Nacional</strong></td><td>IRPJ e CSLL fazem parte do DAS, com regras próprias.</td><td>Fora do foco deste texto. Exige análise específica.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>E a Selic que vem junto com o crédito?</h3>
+      <p>Na repetição de indébito, o valor costuma vir atualizado pela taxa Selic. O Supremo Tribunal Federal decidiu, em 2021, que é inconstitucional cobrar IRPJ e CSLL sobre a Selic recebida na restituição de tributos (Tema 962 da repercussão geral, RE 1.063.187). <!-- VERIFICAR: ementa e tese do Tema 962 no site do STF. --> Em linguagem prática: a discussão do STJ diz respeito ao principal que havia sido deduzido, e não à parte de juros calculada pela Selic. Separar essas duas parcelas é o primeiro passo da conta.</p>
+
       <h2 id="limite-mensal">O limite mensal agrava o descompasso</h2>
       <p>A Lei nº 14.873/2024 passou a limitar o uso mensal de créditos reconhecidos judicialmente quando o valor é muito alto. O Supremo Tribunal Federal validou essa limitação em setembro de 2026, nas ações diretas que a contestavam. Segundo a notícia do próprio STF, a restrição atinge apenas valores acima de R$ 10 milhões. <!-- VERIFICAR: confirmar no acórdão das ADIs 7.587 e 7.609 o piso de R$ 10 milhões, a gradação do limite e o prazo máximo de compensação. --></p>
       <p>Quando se juntam as duas regras, o efeito é este: a empresa pode ter de recolher o imposto sobre o valor reconhecido logo após a habilitação, mas só consegue transformar o crédito em economia de caixa ao longo de vários meses. Um advogado ouvido pelo Valor descreveu a situação com um caso de cliente que habilitaria mais de R$ 270 milhões e poderia compensar cerca de R$ 9 milhões por mês, o que ilustra o tamanho do descasamento. A empresa tira dinheiro do próprio bolso para pagar imposto sobre um crédito que pode demorar a usar por inteiro, resumiu outro advogado na mesma reportagem.</p>
@@ -72,7 +109,8 @@
 
       <h2 id="o-que-nao-se-sabe">O que ainda é dúvida</h2>
       <ul>
-        <li><strong>Quanto do crédito é tributável.</strong> Nem todo valor que a empresa recupera é, necessariamente, renda para esse fim. A discussão sobre a parte do principal e a parte da atualização pela Selic é separada e depende do caso. <!-- VERIFICAR: tratamento do principal e da Selic em indébitos, conforme a tese e a jurisprudência. --></li>
+        <li><strong>Quanto do crédito é tributável.</strong> A Selic recebida na restituição, segundo o STF (Tema 962), não deve sofrer IRPJ e CSLL. Quanto ao principal, depende de ele ter sido deduzido e do regime da empresa (lucro real ou presumido), como explicado acima.</li>
+        <li><strong>O lucro presumido.</strong> A reportagem e a tese não deixam claro como a decisão se aplica a quem apura o imposto pela receita presumida. Não há ainda leitura segura para dizer que o imposto será cobrado nesses casos.</li>
         <li><strong>Créditos ainda não líquidos.</strong> A tese noticiada trata de crédito tributário líquido, reconhecido judicialmente e habilitado. Créditos em outras situações podem ter outro momento de incidência.</li>
         <li><strong>Embargos e modulação.</strong> Decisões em repetitivo podem ser objeto de embargos de declaração, e a definição de efeitos no tempo pode mudar o impacto para quem já habilitou. <!-- VERIFICAR: se houve pedido ou decisão de modulação. --></li>
         <li><strong>Compensação em curso.</strong> Quem já compensou integralmente ou em grande parte precisa conferir como o imposto foi tratado em cada período.</li>

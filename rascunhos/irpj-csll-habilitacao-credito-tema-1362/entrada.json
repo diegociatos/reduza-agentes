@@ -8,7 +8,7 @@
   "categorySlug": "recuperacao",
   "date": "2026-12-11",
   "updated": "2026-12-11",
-  "readingMin": 9,
+  "readingMin": 11,
   "keywords": "irpj csll habilitacao credito tributario tema 1362 stj credito judicial compensacao lei 14873 limite mensal receita federal",
   "ctaTitle": "Sua empresa tem crédito judicial para habilitar?",
   "ctaText": "Mapeamos os créditos reconhecidos na Justiça, separamos o que é tributável, simulamos o caixa entre habilitação e compensação e indicamos o melhor momento de agir.",
@@ -22,8 +22,12 @@
       "Pela tese noticiada, a partir do deferimento da habilitação do crédito perante a Receita Federal. Cada caso exige análise do regime de apuração e da parte tributável do crédito."
     ],
     [
+      "Por que a empresa paga imposto de renda sobre a restituição?",
+      "No lucro real, o tributo pago a mais foi deduzido e reduziu o IRPJ e a CSLL da época. Ao recuperar o valor, a dedução é desfeita e o imposto correspondente aparece. Quem apura pelo lucro presumido não deduziu o tributo, então a discussão é outra."
+    ],
+    [
       "Todo crédito judicial é tributado por IRPJ e CSLL?",
-      "Não necessariamente. A parte do principal e a parte da atualização pela Selic podem ter tratamento diferente, e isso depende do caso. Vale analisar com a contabilidade."
+      "Não necessariamente. A Selic recebida na restituição não deve ser tributada, segundo o STF (Tema 962). O principal pode ser, quando havia sido deduzido na apuração do lucro real. No lucro presumido a análise é diferente."
     ],
     [
       "O limite mensal de compensação muda alguma coisa?",
