@@ -1,0 +1,65 @@
+[
+ {
+  "arquivo": "../../midia/2026-12-18/slide-01.png",
+  "erros": [],
+  "avisos": [
+   "contraste 1.0:1 baixo: \"Fim de ano fiscal\""
+  ],
+  "palavras": 17
+ },
+ {
+  "arquivo": "../../midia/2026-12-18/slide-02.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"O calendário\"",
+   "contraste 3.7:1 baixo: \"02/06\"",
+   "contraste 1.0:1 baixo: \"Quatro datas para\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 1.7:1 baixo: \"datas de fim de ano para empre\"",
+   "contraste 1.0:1 baixo: \"Confira o texto vigente de cad\"",
+   "contraste 3.7:1 baixo: \"Fonte: Receita Federal, 2026.\""
+  ],
+  "palavras": 32
+ },
+ {
+  "arquivo": "../../midia/2026-12-18/slide-03.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 32
+ },
+ {
+  "arquivo": "../../midia/2026-12-18/slide-04.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Quem precisa agir\"",
+   "contraste 3.7:1 baixo: \"04/06\"",
+   "contraste 1.0:1 baixo: \"Veja onde a sua empresa\"",
+   "contraste 1.0:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Empresa do Simples\"",
+   "contraste 3.7:1 baixo: \"Empresa com dívida fiscal\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; confira \""
+  ],
+  "palavras": 24
+ },
+ {
+  "arquivo": "../../midia/2026-12-18/slide-05.png",
+  "erros": [],
+  "avisos": [],
+  "palavras": 13
+ },
+ {
+  "arquivo": "../../midia/2026-12-18/slide-06.png",
+  "erros": [],
+  "avisos": [
+   "contraste 3.2:1 baixo: \"Próximo passo\"",
+   "contraste 3.7:1 baixo: \"06/06\"",
+   "contraste 1.0:1 baixo: \"Quer o seu\"",
+   "contraste 1.0:1 baixo: \"fiscal de fim de ano?\"",
+   "contraste 1.7:1 baixo: \"Fale com a equipe\"",
+   "contraste 1.7:1 baixo: \".\"",
+   "contraste 3.7:1 baixo: \"Fale com a equipe técnica da R\"",
+   "contraste 3.7:1 baixo: \"Conteúdo informativo; cada cas\""
+  ],
+  "palavras": 27
+ }
+]

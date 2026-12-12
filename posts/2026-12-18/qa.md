@@ -1,0 +1,1 @@
+# QA 18/12: peças sem REPROVADO no 1º render; capa, tabela e cartões (18) e estático (19) vistos. Nota 8/10. Fatos: Receita Federal 2026 (trechos de busca; proxy bloqueia páginas). 20/12 é domingo: texto manda confirmar no Portal do Simples.

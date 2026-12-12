@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você já anotou os prazos fiscais de fim de ano?","opcaoA":"Já anotei","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Fim de ano fiscal","titulo":"Quatro datas fecham o ano:","dado":"4","corpo":"20/12, 20/12, 30/12 e 31/12. Veja no feed.","fonte":"Fonte: Receita Federal, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe monta o calendário fiscal.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Prazos, caixa e documentos.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o calendário de fim de ano.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}
