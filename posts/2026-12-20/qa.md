@@ -1,0 +1,1 @@
+# QA 20/12: peças sem REPROVADO no 1º render; capa, tabela e story-dado vistos. Nota 8/10. Fatos: Receita Federal 2026 (Portaria RFB 767 de 3/12; editais 30/12; prazo 20/12), trechos de busca; proxy bloqueia páginas.

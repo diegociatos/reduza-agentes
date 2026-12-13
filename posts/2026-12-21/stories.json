@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa tem débito em negociação com a União?","opcaoA":"Tem","opcaoB":"Não tem","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Transação tributária","titulo":"Negociação simplificada agora vai de R$ 1 mi a:","dado":"R$ 10 mi","corpo":"segundo a Portaria RFB 767, de 3/12.","fonte":"Fonte: Receita Federal, 3/12/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Antes de aderir, a equipe analisa o débito.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Ente, fase e natureza.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel da transação.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

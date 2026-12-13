@@ -1,0 +1,5 @@
+{"slides":[
+ {"tipo":"story-dado","etiqueta":"Último dia","titulo":"Hoje vence o prazo de cancelar opções do Simples:","dado":"20/12","corpo":"Confirme no Portal do Simples Nacional como o prazo é tratado hoje, domingo.","fonte":"Fonte: Receita Federal, 2026.","rodape":"Fale com a equipe"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Prazo de domingo também entra no radar.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"A equipe acompanha as datas de fim de ano.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Qual prazo de fim de ano mais preocupa você?","opcaoA":"Simples","opcaoB":"Dívida fiscal","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"}
+]}
