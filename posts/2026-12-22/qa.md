@@ -1,0 +1,1 @@
+# QA 22/12: 10 PNGs sem REPROVADO; capa, tabela, exemplo e story-dado vistos. Nota 8/10. Fatos: Senado (PRS 76/2026, 9/12/2026, CBS referência 10,5%; TCU 11,3%) confirmados por várias fontes secundárias; sem 10,4%; exemplo hipotético.

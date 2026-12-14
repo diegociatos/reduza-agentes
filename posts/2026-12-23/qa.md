@@ -1,0 +1,1 @@
+# QA 23/12: 10 PNGs sem REPROVADO; capa, tabela, exemplo e story-dado vistos. Nota 8/10. Fatos: Parecer SEI 3.207/2026/MF da PGFN (IBS/CBS fora da base do IPI; ICMS/ISS seguem em controvérsia); sem datas do parecer e sem 'vinculante'; exemplo hipotético.

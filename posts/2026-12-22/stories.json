@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Seu contrato diz preço com tributos inclusos?","opcaoA":"Diz","opcaoB":"Não diz","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Reforma tributária","titulo":"Alíquota de referência da CBS em 2027:","dado":"10,5%","corpo":"fixada pelo Senado em 9/12.","fonte":"Fonte: Senado Federal, 9/12/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe revê cláusulas de preço e repasse.","foto":"pessoa2-quadro","pos":"50% 18%","corpo":"Antes de 2027.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel da CBS.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

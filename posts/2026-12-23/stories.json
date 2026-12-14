@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa destaca IPI nas notas?","opcaoA":"Destaca","opcaoB":"Não destaca","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"IPI e reforma","titulo":"Parecer da PGFN sobre IBS, CBS e IPI:","dado":"3207","corpo":"IBS e CBS ficam fora da base do IPI.","fonte":"Fonte: PGFN, Parecer SEI 3.207/2026/MF.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe confere a base do IPI nas notas.","foto":"pessoa2-reuniao","pos":"50% 18%","corpo":"Antes de decidir.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do IPI.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

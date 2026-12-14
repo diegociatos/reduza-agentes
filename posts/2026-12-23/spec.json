@@ -1,0 +1,8 @@
+{"slides":[
+ {"tipo":"capafoto","etiqueta":"IPI e reforma","titulo":"IBS e CBS ficam fora da base do ==IPI==.","foto":"retrato-pessoa3","pos":"50% 15%","apoio":"Segundo parecer da PGFN."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"O parecer","pagina":"02/06","titulo":"Parecer SEI ==3207==/2026.","dado":"3207","corpo":"da PGFN concluiu que IBS e CBS não integram a base do IPI.","destaque":"São tributos calculados 'por fora'.","fonte":"Fonte: PGFN, Parecer SEI 3.207/2026/MF."},
+ {"tipo":"miolo","tema":"escuro","etiqueta":"Em resumo","pagina":"03/06","titulo":"O que o parecer ==diz==.","tabela":{"colunas":["Ponto","Situação"],"linhas":[["IPI","IBS e CBS fora da base"],["ICMS e ISS","Controvérsia segue"],["Natureza","Parecer, não é lei"]]},"fonte":"Fonte: PGFN, 2026."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Exemplo hipotético","pagina":"04/06","titulo":"Confira a ==base== da nota.","cartoes":[{"rotulo":"Base correta","valor":"R$ 100.000"},{"rotulo":"Base com erro","valor":"R$ 101.000"}],"resultado":"Com IPI a 10%, são R$ 100 a mais por operação.","fonte":"Valores hipotéticos; cada caso exige análise individual."},
+ {"tipo":"pessoa","tema":"escuro","etiqueta":"Quem responde por você","pagina":"05/06","titulo":"A equipe revisa o seu ==IPI==.","foto":"equipe-reduza","pos":"50% 40%","legenda":"Equipe Reduza Tributos","corpo":"Apuração e notas emitidas.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"cta","tema":"claro","pagina":"06/06","titulo":"Industrializa? Vale ==analisar== o IPI.","corpo":"Veja o cenário **na sua apuração**.","secundario":"Salve este post","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}
