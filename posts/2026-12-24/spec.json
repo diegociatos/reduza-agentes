@@ -1,0 +1,8 @@
+{"slides":[
+ {"tipo":"capafoto","etiqueta":"Fim de ano","titulo":"Antes de virar o ==ano==: o que conferir.","foto":"retrato-pessoa4","pos":"50% 15%","apoio":"Checklist para a sua empresa."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"O que fecha","pagina":"02/06","titulo":"Dois prazos ==curtos==.","dado":"30/12","corpo":"é o fim da adesão aos editais RFB 9 e 10 de transação tributária.","destaque":"E 31/12 fecha o regime de caixa no Simples.","fonte":"Fonte: Receita Federal, 2026."},
+ {"tipo":"miolo","tema":"escuro","etiqueta":"Em resumo","pagina":"03/06","titulo":"Checklist de ==dezembro==.","tabela":{"colunas":["Item","Pergunta"],"linhas":[["Transação","Vale aderir?"],["Simples","Recebi até 31/12?"],["Notas","Tem IBS e CBS?"]]},"fonte":"Fonte: Receita Federal, 2026."},
+ {"tipo":"miolo","tema":"claro","etiqueta":"Antes de decidir","pagina":"04/06","titulo":"Duas perguntas ao ==contador==.","cartoes":[{"rotulo":"Pergunta 1","valor":"Meu caixa fecha dezembro?"},{"rotulo":"Pergunta 2","valor":"Minha nota está pronta?"}],"resultado":"Cada empresa tem um cenário diferente.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"pessoa","tema":"escuro","etiqueta":"Quem responde por você","pagina":"05/06","titulo":"A equipe revisa o ==fechamento==.","foto":"equipe-trabalho","pos":"50% 30%","legenda":"Equipe Reduza Tributos","corpo":"Dívidas, regime e notas fiscais.","fonte":"Conteúdo informativo; cada caso exige análise individual."},
+ {"tipo":"cta","tema":"claro","pagina":"06/06","titulo":"Vai virar o ano? Vale ==revisar==.","corpo":"Veja o cenário **antes de 2027**.","secundario":"Salve este post","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}

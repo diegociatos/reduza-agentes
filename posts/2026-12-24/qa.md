@@ -1,0 +1,1 @@
+# QA 24/12: 10 PNGs QA ok sem REPROVADO; capa, tabela, dado e story-dado vistos. Nota 8/10. Fatos já usados: editais RFB 9 e 10 até 30/12 e regime de caixa 31/12 (Receita Federal, 2026); sem fato novo.
