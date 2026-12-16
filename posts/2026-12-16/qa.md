@@ -1,1 +1,2 @@
 # QA 16/12: peças sem REPROVADO no 1º render; capa/regra/cartões (16) e estático (17) vistos. Nota 8/10. Fatos: Receita Federal/CGSN 2026 e editais RFB 9 e 10/2026 (trechos de busca; proxy bloqueia páginas). Sem número inventado.
+# QA PUC (16/12): 7 PNGs QA ok; capa, dado, tabela e story vistos. Nota 8/10. Pedido do Diego (recorte de matéria). Fontes: IN RFB 2.355 e manual PUC da Receita (7/12/2026), confirmados por busca em fontes independentes; sem citar jornal ou advogados; sem número de saldo da Receita.
