@@ -1,1 +1,2 @@
 # QA 17/12: peças sem REPROVADO no 1º render; capa/regra/cartões (16) e estático (17) vistos. Nota 8/10. Fatos: Receita Federal/CGSN 2026 e editais RFB 9 e 10/2026 (trechos de busca; proxy bloqueia páginas). Sem número inventado.
+# QA story 17:30 (17/12): QA ok, PNG visto, nota 8/10. Fato: LC 227/2026 suspende prazos processuais do PAF federal de 20/12 a 20/01 (Receita Perguntas e Respostas, fev/2026, e imprensa).

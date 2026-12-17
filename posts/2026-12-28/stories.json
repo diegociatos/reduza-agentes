@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa já conhece o PNCT?","opcaoA":"Conhece","opcaoB":"Não conhece","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Reforma tributária","titulo":"O programa de conformidade vale até:","dado":"31/12/2027","corpo":"para a transição do IBS e da CBS.","fonte":"Fonte: Ato Conjunto RFB/CGIBS nº 9, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe acompanha a transição de 2027.","foto":"pessoa2-reuniao","pos":"50% 18%","corpo":"IBS, CBS e notas.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o carrossel do PNCT.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

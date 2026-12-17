@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa tem processo fiscal em andamento?","opcaoA":"Tem","opcaoB":"Não tem","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Contencioso fiscal","titulo":"A contagem dos prazos processuais retoma em:","dado":"21/01","corpo":"no processo administrativo fiscal federal.","fonte":"Fonte: Receita Federal, LC 227/2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe controla o calendário de prazos.","foto":"equipe-trabalho","pos":"50% 30%","corpo":"Processos e vencimentos.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o calendário de prazos.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}

@@ -1,0 +1,1 @@
+# QA 28/12: 10 PNGs QA ok; capa e tabela vistos. Nota 8/10. Fatos: Ato Conjunto RFB/CGIBS nº 9, de 1/12/2026 (PNCT: adesão automática, efeitos até 31/12/2027), publicado no DOU de 2/12; confirmado por várias fontes; texto integral do art. 6º (não penalização) NÃO lido, por isso sem promessa de ausência de multa nas peças.
