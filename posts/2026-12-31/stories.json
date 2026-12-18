@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-dado","etiqueta":"Simples Nacional","titulo":"Corte do regime de caixa no Simples:","dado":"31/12","corpo":"valores não recebidos entram em dezembro.","fonte":"Fonte: Receita Federal, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe fecha 2026 ao seu lado.","foto":"equipe-reduza","pos":"50% 30%","corpo":"Obrigada pela confiança.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa já fechou o caixa de dezembro?","opcaoA":"Já fechou","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-cta","etiqueta":"Feliz 2027","titulo":"Feliz Ano Novo de toda a equipe.","corpo":"Que 2027 chegue com planejamento.","chamada":"Fale com a equipe técnica"}
+]}

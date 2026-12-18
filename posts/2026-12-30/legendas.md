@@ -1,0 +1,1 @@
+Hoje é o último dia para aderir aos editais de transação RFB nº 9 e nº 10 (prazo até 30/12/2026, segundo a Receita Federal). Aderir pode implicar confissão da dívida: avalie seu caso antes. Conteúdo informativo; cada caso exige análise individual. #transacaotributaria #reduzatributos

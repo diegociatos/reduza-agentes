@@ -1,0 +1,1 @@
+Simples Nacional: valores de operações até 31/12/2026 e não recebidos entram na apuração de dezembro; em 2027 a apuração passa a ser por competência (CGSN 196/2026). Confira seu fechamento. Conteúdo informativo; cada caso exige análise individual. Feliz 2027! #simplesnacional #reduzatributos

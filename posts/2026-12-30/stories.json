@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Sua empresa avaliou os editais de transação?","opcaoA":"Avaliou","opcaoB":"Ainda não","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-dado","etiqueta":"Transação tributária","titulo":"A adesão aos editais RFB 9 e 10 termina hoje:","dado":"30/12","corpo":"segundo a Receita Federal.","fonte":"Fonte: Receita Federal, 2026.","rodape":"Veja no feed"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"A equipe analisa o seu débito antes de aderir.","foto":"pessoa2-reuniao","pos":"50% 18%","corpo":"Ente, fase e natureza.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Para salvar","titulo":"Salve o calendário de prazos.","corpo":"Leve a lista ao seu contador.","chamada":"Fale com a equipe técnica"}
+]}
