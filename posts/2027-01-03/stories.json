@@ -1,0 +1,5 @@
+{"slides":[
+ {"tipo":"story-pergunta","etiqueta":"Pergunta do dia","titulo":"Você sabe qual regime tributário a sua empresa usa?","opcaoA":"Sei","opcaoB":"Não sei","corpo":"Responda por mensagem direta.","rodape":"Responda no direct"},
+ {"tipo":"story-equipe","etiqueta":"Bastidor","titulo":"Domingo de planejamento.","foto":"equipe-reduza","pos":"50% 30%","corpo":"Organize 2027 antes da segunda.","legenda":"Equipe Reduza Tributos"},
+ {"tipo":"story-cta","etiqueta":"Fale com a equipe","titulo":"Comece a semana com clareza.","corpo":"Conteúdo informativo; cada caso exige análise individual.","chamada":"Fale com a equipe técnica"}
+]}

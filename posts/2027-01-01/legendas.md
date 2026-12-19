@@ -1,0 +1,1 @@
+2027 começa com a CBS. Pela LC 214/2025, a partir de 1º de janeiro de 2027 a CBS passa a substituir o PIS e a Cofins. Vale revisar contratos, preços e sistemas. Sua empresa já fez essa revisão? Fale com a equipe técnica: WhatsApp (31) 99712-9789. Conteúdo informativo; cada caso exige análise individual. #reformatributaria #cbs #planejamentotributario #feliz2027
