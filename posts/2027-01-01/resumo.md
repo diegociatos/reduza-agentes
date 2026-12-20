@@ -1,1 +1,2 @@
-# 2027-01-01 resumo: ver Metricool; agendado em 19/12.
+# 2027-01-01 resumo (agendado 20/12 após autorização do Diego)
+Stories 08:00 (476892431), 13:30 (476892686), 15:30 (476892784), 19:30 (476892876); IG 12:00 (476892989), FB 12:10 (476893082), LinkedIn 08:30 (476893165).
