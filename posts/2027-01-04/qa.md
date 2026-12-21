@@ -1,0 +1,2 @@
+# QA 2027-01-04 (segunda)
+QA automático ok em todas as peças; PNGs principais abertos (estático, story dado, story cta); nota 8/10. Sem nome/cargo, sem vermelho, Book Antiqua, logo real. Fato: prazo de 20/01/2027 para informar receitas de dezembro/2026 no PGDAS-D "Receitas Anteriores à Opção" (Fenacon, LegisWeb, ReformaTributária.com; gov.br bloqueado; atribuído à Receita Federal). Carrossel substituído por estático+4 stories nesta data (feriado prolongado).
