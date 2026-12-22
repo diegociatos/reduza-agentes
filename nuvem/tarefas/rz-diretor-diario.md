@@ -30,7 +30,7 @@ Arte e publicação: siga `ferramentas/arte/LEIAME.md` (fontes, render, URL púb
 
 ## Rotinas do dia (a partir de 08/12/2026)
 06h30 produção e agendamento do dia (`rz-producao-diaria.md`) · 07h19 diretor manhã (fila, produção, notícia) · 10h13, 14h13, 17h13 monitor de notícias (`rz-monitor.md`) · 12h47 e 16h23 **diretor cobra**: conta o que deveria ter saído até agora (stories, feed) e **corrige na hora** (reagenda, produz o que faltou, escreve ordem à produção) · 18h43 diretor noite (relatório). Falha da produção = o diretor refaz o que faltou nessa rodada, sem esperar.
-Meta de stories: 5 a 6 por dia útil.
+Meta de stories: NENHUMA cadência fixa. Regra do Diego (22/12/2026): story só de notícia nova confirmada; a cobrança NÃO preenche slot de story vazio.
 
 ## Rotina diária
 ### Manhã (~07h19, plano e produção)

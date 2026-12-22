@@ -6,6 +6,12 @@ Autoridade (Diego, 07/12/2026): "a partir de amanhã você assume as postagens d
 1. `git checkout claude/auditoria-arte && git pull`. Clonar `diegociatos/diegociatos-agentes` (fonte Book Antiqua) e `diegociatos/reduza-tributos` branch `claude/assets-equipe` (fotos) em /home/user; `sh ferramentas/arte/instalar-fontes.sh`.
 2. `getBrandSettings` (id 7463430) e `getScheduledPosts` de hoje a +3 dias: nunca duplicar.
 
+## REGRA DO DIEGO (22/12/2026), vale acima de tudo
+"Você está postando muito story. Foque em postar somente o que é notícia nova. Não fica postando coisa aleatória no story, senão fica muita informação."
+- **Story só de notícia nova**, confirmada (rz-monitor). Sem story de pergunta, bastidor/equipe, CTA, "bom dia", "veja no feed" ou repetição de dado. Sem cadência fixa de horários.
+- Dia sem notícia nova = **zero story**. A tabela de cadência abaixo vale só para o FEED (carrossel/estático/LinkedIn), não para stories.
+- Cobrança do diretor e produção: não preencher slot de story vazio. Máximo 1 a 2 stories por dia, só notícia.
+
 ## Cadência do dia (meta; ajustar pelo diretor com a regra do teste)
 | Hora | Peça | Rede |
 |---|---|---|
