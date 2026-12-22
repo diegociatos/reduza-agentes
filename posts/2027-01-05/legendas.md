@@ -1,0 +1,1 @@
+Planejamento começa em janeiro. Revisar regime tributário, contratos e calendário de obrigações no início do ano evita surpresas nos doze meses seguintes. Na sua empresa, quem cuida desse calendário? Fale com a equipe técnica: WhatsApp (31) 99712-9789. Conteúdo informativo; cada caso exige análise individual. #planejamentotributario #reduzatributos #2027
