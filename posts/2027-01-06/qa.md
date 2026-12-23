@@ -1,0 +1,2 @@
+# QA 2027-01-06 (quarta), só feed (regra do Diego, 22/12: story só de notícia nova)
+QA automático ok; PNG aberto; nota 8/10. Sem nome/cargo, sem vermelho, Book Antiqua, logo real. Fato: Ato Conjunto RFB/CGIBS nº 15 cria regime transitório para pagar o saldo definitivo de CBS/IBS dos períodos jan–out/2027 (LegisWeb, Coad, Fenacon; gov.br bloqueado, texto integral não lido). Sem datas específicas por mês: NÃO SEI.
