@@ -1,1 +1,3 @@
 # QA 23/12: 10 PNGs sem REPROVADO; capa, tabela, exemplo e story-dado vistos. Nota 8/10. Fatos: Parecer SEI 3.207/2026/MF da PGFN (IBS/CBS fora da base do IPI; ICMS/ISS seguem em controvérsia); sem datas do parecer e sem 'vinculante'; exemplo hipotético.
+# QA 2026-12-23 (story de notícia URGENTE, STF adia CBS para 1º/3/2027)
+1ª versão: etiqueta longa estourava a "pílula" (reprovada); reescrita só "URGENTE". QA ok, PNG visto, nota 8/10. Fatos: Toffoli homologou em 21/12 acordo (União, CGIBS, confederações) que adia a cobrança da CBS e do IBS/IS para 1º/3/2027; referendo virtual 21–22/12 (resultado NÃO SEI). Fontes: STF (convocação), Agência Brasil, CNN Brasil, Migalhas, SBT.
