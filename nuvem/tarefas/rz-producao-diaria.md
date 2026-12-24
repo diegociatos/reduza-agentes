@@ -1,3 +1,10 @@
+## REGRA DO DIEGO, 24/12/2026 (vale acima de tudo)
+"Máximo 2 stories por dia, e só se houver matéria relevante. Senão, não posta. Um assunto é postado UMA vez; morreu, não volta." (Falei do adiamento da CBS umas 10 vezes; basta uma.)
+- Cada notícia/assunto vira no máximo UM post (story OU feed), em UMA rodada. Sem repetir, sem resumo, sem "atualização" do mesmo assunto, sem refazer posts antigos por causa de notícia já postada.
+- Stories: no máximo 2 por dia, só notícia nova relevante e ainda não postada. Dia sem matéria = zero story.
+- Não propor nem fazer rascunho/refazer de posts agendados por causa de notícia: o Diego decidiu deixar como está.
+- Adiamento da CBS/IBS para 1º/3/2027: ASSUNTO ENCERRADO (já postado em 23/12). Não postar mais.
+
 # rz-producao-diaria: produz e agenda o dia inteiro (todo dia, 06h30). Assume as redes da Reduza a partir de 08/12/2026.
 
 Autoridade (Diego, 07/12/2026): "a partir de amanhã você assume as postagens das redes da Reduza, inclusive vários stories durante o dia. Sua obrigação é fazer a rede crescer." Publica sozinho se passar nos portões. Siga `nuvem/COMUM.md`, `ferramentas/arte/LEIAME.md` e **`ferramentas/arte/PORTAO-DE-QUALIDADE.md`**. Marca Metricool **7463430**, nunca outra. Fuso America/Sao_Paulo. Nunca gaste dinheiro, nunca mexa em bio/nome/foto/anúncio.
