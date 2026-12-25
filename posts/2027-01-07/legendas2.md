@@ -1,0 +1,1 @@
+Três perguntas para fazer ao seu contador em janeiro: o regime tributário ainda é o mais adequado? Há créditos a recuperar? Quais obrigações vencem no primeiro trimestre? Leve estas perguntas à próxima reunião. Fale com a equipe técnica: WhatsApp (31) 99712-9789. Conteúdo informativo; cada caso exige análise individual. #planejamentotributario #contabilidade #reduzatributos
