@@ -1,0 +1,6 @@
+{"slides":[
+ {"tipo":"capa","etiqueta":"Regime tributário","titulo":"Sua empresa está no ==regime== certo?","fonte":"Fonte: LC 123/2006 e Lei 9.718/1998, art. 13"},
+ {"tipo":"miolo","etiqueta":"O dado","pagina":"02/04","titulo":"O limite do Simples Nacional.","dado":"R$ 4,8 mi","corpo":"de **receita bruta anual** é o teto, em regra, para optar pelo **Simples Nacional**.","destaque":"Acima disso, outro regime se aplica.","fonte":"LC 123/2006, art. 3º."},
+ {"tipo":"miolo","etiqueta":"Comparativo","pagina":"03/04","titulo":"Três regimes, três perguntas.","tabela":{"colunas":["Regime","Em regra","Base"],"linhas":[["Simples","Receita até R$ 4,8 mi","LC 123/2006"],["Presumido","Receita até R$ 78 mi","Lei 9.718/1998"],["Real","Obrigatório acima disso","Lei 9.718/1998"]],"fonteNaUltima":true},"fonte":"Há exceções por atividade. Cada caso exige análise individual.","destaque":"Teto de receita não decide sozinho."},
+ {"tipo":"cta","pagina":"04/04","titulo":"Já comparou os regimes?","corpo":"Confira com a contabilidade **antes de decidir**.","chamada":"Fale com a equipe técnica da Reduza Tributos"}
+]}
